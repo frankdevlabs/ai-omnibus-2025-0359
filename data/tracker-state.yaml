@@ -5,22 +5,23 @@
 # same T1-*/T2-*/T3-* codes. STATUS.md's "As of" date = this file's `last_run`.
 #
 # Ships EMPTY — the first tracker run populates it. Nothing to seed by hand.
-last_run: 2026-12-09T14:18:17Z
+last_run: 2026-12-10T14:19:00Z
 sources:
-  # T1-01: OEIL HTTP 200 (170 KB). Normalized hash drifted (6d995c91 -> 97b5cd71)
+  # T1-01: OEIL HTTP 200 (170 KB). Normalized hash drifted (97b5cd71 -> 6283c85b)
   # but every legislative field is historical/stable: Status "Procedure completed",
-  # final act Regulation 2026/1744 (OJ L, 24.07.2026), latest Key events 08/07/2026
-  # (EP 1st reading), 24/07/2026 (final act signed + published). No event dated Dec
-  # 2026, no nudif. Delta = the rotating interest-representatives widget. Re-baselined, no issue.
+  # final act Regulation 2026/1744 (final act published OJ 24/07/2026). Key events end
+  # at 16/06/2026 (EP 1st reading T10-0198/2026), 29/06/2026 (Council adopted),
+  # 08/07/2026 (final act signed), 24/07/2026 (OJ). No event dated Oct-Dec 2026,
+  # no nudif. Delta = the rotating interest-representatives widget. Re-baselined, no issue.
   T1-01:
-    last_seen_hash: "sha256:97b5cd71ea643a0ec21a9ce35dd38c68ac7a3c9891ce239038dd57f528f3258e"
-    last_seen_at: 2026-12-09T14:18:17Z
+    last_seen_hash: "sha256:6283c85bb74901fa2aaf2abf74d3479bd12e66b4f212171155f3638f48d9cf7b"
+    last_seen_at: 2026-12-10T14:19:00Z
   # T1-02: Cellar HTTP 200. Hash UNCHANGED (f253751f) — still the EXPRESSION-level
   # OBJECT NOTICE of base proposal COM(2025) 836 (2025/0359(COD)). Same base CELEX
   # 52025PC0836; no final-act CELEX, no 2026/1744, no nudif. last_seen_at advanced.
   T1-02:
     last_seen_hash: "sha256:f253751ff3b69eb8e5a602d7bedec51f9aaeebeac957b8f1bbff6632cf923488"
-    last_seen_at: 2026-12-09T14:18:17Z
+    last_seen_at: 2026-12-10T14:19:00Z
   # T1-03: AWS-WAF challenge (HTTP 202, 2035 B) — unreachable-by-design, hash NOT
   # updated (kept the 26-Jun real-page baseline). Relied on T1-01/T1-02. Health #66.
   T1-03:
@@ -30,57 +31,58 @@ sources:
   # text, no new ST number. last_seen_at advanced.
   T1-04:
     last_seen_hash: "sha256:40c4d5719f2b3ba614092c56307132a99cb5676572e59b75ebd2a21523f83e98"
-    last_seen_at: 2026-12-09T14:18:17Z
+    last_seen_at: 2026-12-10T14:19:00Z
   # T1-05: HTTP 202 AWS-WAF challenge (frozen). Unreachable-by-design; hash NOT
   # updated (kept 2026-07-23 9041b5f0 baseline); last_seen_at NOT advanced.
   # Relied on T1-01/T1-02. Noted in health (#66).
   T1-05:
     last_seen_hash: "sha256:9041b5f00210fae191814ab6e93af95f7ce358f40fc492f1c43455ef16bc5fad"
     last_seen_at: 2026-07-23T13:20:00Z
-  # T1-06: digital-strategy library HTTP 200 (47 KB); hash drifted (2e0338c3 ->
-  # 03128b75) but the listing is unchanged in substance: 19 Nov 2025 proposal
-  # publication + the "AI Omnibus enters into force" (27 Jul 2026) news item,
-  # "Last update 27 July 2026". No new document/corrigendum. Delta = page
-  # furniture. Re-baselined, no issue.
+  # T1-06: digital-strategy library HTTP 200 (47 KB); hash oscillated back
+  # (03128b75 -> 2e0338c3, a known two-state furniture flip) but the listing is
+  # unchanged in substance: 19 Nov 2025 proposal publication + the "AI Omnibus
+  # enters into force" (27 Jul 2026) news item, "Last update 27 July 2026". No new
+  # document/corrigendum, no 2026/1744. Delta = page furniture. Re-baselined, no issue.
   T1-06:
-    last_seen_hash: "sha256:03128b7584ff2692a326dd54fd76d0609c8160320c12a9fc076ae1384344c928"
-    last_seen_at: 2026-12-09T14:18:17Z
+    last_seen_hash: "sha256:2e0338c3bea3f8345b0b0d627bdc6c8a2116d709c494286d635bb2516077bee4"
+    last_seen_at: 2026-12-10T14:19:00Z
   # T1-07: AWS-WAF challenge page (doceo 202, frozen) — rely on T1-01.
   # last_seen_at NOT advanced. Noted in health (#66).
   T1-07:
     last_seen_hash: "sha256:48c50f84029022705d565bd9582319997e623c868c0679f3560f6c57d9e4e3ba"
     last_seen_at: 2026-06-11T06:23:11Z
-  # T1-08: EDPB HTTP 200. Hash drifted (2b7424d6 -> 7bc2d677) but the Related
+  # T1-08: EDPB HTTP 200. Hash drifted (7bc2d677 -> a357a798) but the Related
   # documents on the Joint Opinion 1/2026 (Digital Omnibus on AI, 2025/0359) page are
   # unchanged from last run: "Template for Cross-Regulatory Cooperation Agreements"
   # (Other guidance, 02 Dec 2026) + the 12 Nov 2026 EDPB Correspondence, both already
   # tracked in OPEN issue #68. Newest date still 02 Dec 2026; no new document.
   # Delta = page furniture. Re-baselined, no issue.
   T1-08:
-    last_seen_hash: "sha256:7bc2d677902c090b7bb88e139e99457f0567c326aa20063941369f203c08c800"
-    last_seen_at: 2026-12-09T14:18:17Z
-  # T1-09: AI-Act implementation-timeline HTTP 200; hash drifted (a6580d19 ->
-  # 7cab703c) but omnibus-amended application dates still show (2 December 2027
+    last_seen_hash: "sha256:a357a798f7cb13a0f0f8f1ad8ded19847979ee3b63abb9f6947b1bdf3429d9a9"
+    last_seen_at: 2026-12-10T14:19:00Z
+  # T1-09: AI-Act implementation-timeline HTTP 200; hash drifted (7cab703c ->
+  # dbb4b376) but omnibus-amended application dates still show (2 December 2027
   # Annex III / 2 August 2028 Annex I), page's own "Last updated: 31 August 2026"
   # unchanged, no 2026/1744/nudif/postpone delta. Delta = page furniture.
   # Re-baselined, no issue.
   T1-09:
-    last_seen_hash: "sha256:7cab703c5a9bda6d96ce123e0fc230cf1bbf681d114f52a9c3de096fefae7e1f"
-    last_seen_at: 2026-12-09T14:18:17Z
-  # T1-10: NL dossier 21501-33 HTTP 200. Hash drifted (9ff38be8 -> 7d857152);
-  # ZERO in-scope keywords (no AI-verordening / kunstmatige intelligentie /
-  # Digital Omnibus / omnibus / vereenvoudiging / uitstel / AI-Act / 836 / 2025/0359).
-  # Latest items Telecomraad 1 Dec 2026 + Energie-/Transportraad furniture. Out of
-  # scope. Re-baselined, no issue.
+    last_seen_hash: "sha256:dbb4b37676f46e2291acb7ac228248ace8b5a91cf35840d8f363b461e0c25afa"
+    last_seen_at: 2026-12-10T14:19:00Z
+  # T1-10: NL dossier 21501-33 HTTP 200. Hash drifted (7d857152 -> 2795a487); only
+  # scope-keyword present is "uitstel", but in an ENERGY context ("terugverdientijd
+  # bij de energiebesparingsplicht ... uitstellen", 10-12-2026) — NOT the AI file.
+  # No AI-verordening / kunstmatige intelligentie / Digital Omnibus / omnibus /
+  # AI-Act / 836 / 2025/0359. Latest items Telecomraad 1 Dec 2026 + Energieraad
+  # furniture. Out of scope. Re-baselined, no issue.
   T1-10:
-    last_seen_hash: "sha256:7d857152f6bd8227e4e3cd953b1108e0a1e3fb5640d8cc6d33ec8db1fd3867c9"
-    last_seen_at: 2026-12-09T14:18:17Z
+    last_seen_hash: "sha256:2795a487c34ebda969a534a27d6d7c0605bf59f4f2acae38120bd018371b1faf"
+    last_seen_at: 2026-12-10T14:19:00Z
   # T1-11: NL Kamervragen RSS HTTP 200, hash UNCHANGED (9dcc8a01). Newest item
   # still ah-1281565 (deepfake pornografie, already in issue #72). No new question
   # or answer after last run. last_seen_at advanced.
   T1-11:
     last_seen_hash: "sha256:9dcc8a012161962a239890b3bece8c6232578225e2c3905a95a3db5c675a916b"
-    last_seen_at: 2026-12-09T14:18:17Z
+    last_seen_at: 2026-12-10T14:19:00Z
   # T1-12: AUTO-PAUSED 2026-09-24 — ep_committee_docs.py exit 2 (0 es_document
   # blocks; AWS-WAF/layout block) continuously since last success 2026-07-23
   # (>14 consecutive days). File 2025/0359 is fully adopted (Reg 2026/1744) so
@@ -117,38 +119,43 @@ sources:
       - PE784.179v01-00
     last_seen_at: 2026-07-23T13:20:00Z
   # T2-01: techpolicy.press RSS healthy (HTTP 200, 1.80 MB). Hash drifted
-  # (4f9e309c -> a3d9bf41) from feed rotation. No item published after last run
-  # matches the filter (ai omnibus / digital omnibus / ai act / 2025/0359 / nudif).
-  # Re-baselined, no issue.
+  # (a3d9bf41 -> b29c2c9f) from feed rotation. New items (09-10 Dec) are on US
+  # Congress/NDAA, Meta/Rohingya, DSA review, data centers — none match the filter
+  # (ai omnibus / digital omnibus / ai act / 2025/0359 / nudif). Newest matching item
+  # is 08 Dec (pre-last-run, already seen). Re-baselined, no issue.
   T2-01:
-    last_seen_hash: "sha256:a3d9bf414a7ce6ef496176d8b5fc6f853e7bb0a9dda4631c29d8096dd06ebac9"
-    last_seen_at: 2026-12-09T14:18:17Z
-  # T2-02: medialaws tracker HTTP 200. Hash drifted (78f97c3c -> a190ea5e). The
-  # AI-file section still the stable "practical implementation of the AI Act"
-  # framing (Digital Omnibus on AI, COM(2025) 836; OJ publication 24 Jul 2026 — all
-  # historical milestones); no 2026/1744/new AI-file dated item. The live sibling is
-  # the data file 2025/0360 which this both-files tracker also covers. Delta =
-  # furniture / data-file-driven. Re-baselined, no issue.
+    last_seen_hash: "sha256:b29c2c9f2cfbcf1f34ab1fd7f6ece20044b230f7682956712ee83202e65ecdb2"
+    last_seen_at: 2026-12-10T14:19:00Z
+  # T2-02: medialaws tracker HTTP 200. Hash oscillated back (a190ea5e -> 78f97c3c).
+  # The AI-file section still the stable "practical implementation of the AI Act"
+  # framing (Digital Omnibus on AI, COM(2025) 836; "Last updated: 24 July 2026"); no
+  # 2026/1744 / new AI-file dated item. The live sibling is the data file 2025/0360
+  # (COM(2025) 837) which this both-files tracker also covers. Delta = furniture /
+  # data-file-driven. Re-baselined, no issue.
   T2-02:
-    last_seen_hash: "sha256:a190ea5ed11064c16bf02babd588bbd073cd52611dd0e248e7318f993fc53dcd"
-    last_seen_at: 2026-12-09T14:18:17Z
-  # T2-03: EDRi feed HTTP 200, hash UNCHANGED (8452f3bd). No new item and none
-  # matches the filter (ai act / ai omnibus / digital omnibus). last_seen_at advanced.
+    last_seen_hash: "sha256:78f97c3c2b4d20a51290f9c14b836fba83d2cd7389bc709c3af19c91a08d121d"
+    last_seen_at: 2026-12-10T14:19:00Z
+  # T2-03: EDRi feed HTTP 200, hash drifted (8452f3bd -> 6a60c9af). New items (10 Dec)
+  # match "digital omnibus" but ALL concern the DATA file: "Privacy-enhancing
+  # technologies..." (explicitly "Digital Omnibus on Data"), EDRi-gram 10 Dec, mass
+  # data retention, Pegasus spyware, Digital Fairness Act, 2026-in-review — none on
+  # the AI file 2025/0359. Out of scope (sibling 2025/0360). Re-baselined, no issue.
   T2-03:
-    last_seen_hash: "sha256:8452f3bd340e19e983501a1a0eb885564dd04898997ecf7da4e1607bb209f51f"
-    last_seen_at: 2026-12-09T14:18:17Z
-  # T2-04: ieu-monitoring /feed HTTP 200. Hash drifted (23ef0ed6 -> e62c8049) from
-  # feed rotation. Keyword matches are all `compet` — EU competition/merger-control
-  # clearances (Getty/Koch, DSBV/Octopus, Sony/TCL, Idex/IIF), OECD notes, DMA cloud
-  # gatekeeper designation. ZERO in-scope AI-file keywords across the whole feed
-  # (no 2025/0359 / 836 / Digital Omnibus on AI / AI Omnibus / nudif / 2024/1689 /
-  # Telecom Council). Out of scope. Re-baselined, no issue.
+    last_seen_hash: "sha256:6a60c9af1c00cf3498ca7e581394b79c30ff41d432437d33d6a68f3335d04907"
+    last_seen_at: 2026-12-10T14:19:00Z
+  # T2-04: ieu-monitoring /feed HTTP 200. Hash drifted (e62c8049 -> a3d96e79) from
+  # feed rotation. Keyword matches are all `compet` — competition/merger-control
+  # clearances, cloud-gatekeeper designations (Amazon/Microsoft under DMA), state
+  # aid, a merger-control overhaul, "MEPs seek deeper cuts in regulatory costs".
+  # ZERO in-scope AI-file keywords (no 2025/0359 / 836 / Digital Omnibus on AI /
+  # AI Omnibus / nudif / 2024/1689 / Telecom Council). Out of scope. Re-baselined, no issue.
   T2-04:
-    last_seen_hash: "sha256:e62c804909dfe25e4f79dd3831739be31df9eb9c474885b0a4692a005f2b8798"
-    last_seen_at: 2026-12-09T14:18:17Z
-  # T2-05: globalpolicywatch feed HTTP 200, hash drifted (39e700ab -> 5145f06e)
-  # from feed rotation. No item published after last run matches the filter
-  # (ai act / ai omnibus / digital omnibus / artificial intelligence). Re-baselined, no issue.
+    last_seen_hash: "sha256:a3d96e79078f3aee98788951250f142175f5d4bf98df20dece5597d5a41f9e8a"
+    last_seen_at: 2026-12-10T14:19:00Z
+  # T2-05: globalpolicywatch feed HTTP 200, hash drifted (5145f06e -> 40af6277)
+  # from feed furniture. Newest item 01 Dec 2026 (pre-last-run); no item matches the
+  # filter (ai act / ai omnibus / digital omnibus / artificial intelligence) that is
+  # new after last run. Re-baselined, no issue.
   T2-05:
-    last_seen_hash: "sha256:5145f06e637fdd189d31cb914d51453320eeb99542ec8cf8de28fe76ce8fe8ce"
-    last_seen_at: 2026-12-09T14:18:17Z
+    last_seen_hash: "sha256:40af627752258a6baef12a9a481d83ebe773f7007ac647b70110dd118d675918"
+    last_seen_at: 2026-12-10T14:19:00Z
