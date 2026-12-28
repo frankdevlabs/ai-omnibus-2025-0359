@@ -1,90 +1,93 @@
-# Status snapshot — 2025/0359 (COD)
+# Status snapshot — Digital Omnibus on AI (Regulation (EU) 2026/1744)
 
 | Field | Value |
 |---|---|
-| **Procedure** | **2025/0359 (COD)** — EU Ordinary Legislative Procedure · [Oeil procedure file](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0359(COD)) |
-| **Proposal** | **COM(2025) 836 final** (2025-11-19) + SWD(2025) 836 — [digest](docs/commission-proposal.md) · [base-text extracts](extracts/commission/) · [EUR-Lex](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52025PC0836) |
-| **Legal bases** | Article 114 TFEU (OLP per Article 294 TFEU) |
-| **OLP stage** | 1st reading **completed — act adopted, signed and PUBLISHED**. **EP adopted its 1st-reading text `T10-0198/2026` on 16 Jun 2026** (423/57/174); the **Council adopted the act at 1st reading on 29 Jun 2026** (final green light); the **final act was signed by the two Presidents on 8 Jul 2026**; and it was **published in the Official Journal on 24 Jul 2026 as Regulation (EU) 2026/1744** (CELEX 32026R1744). OEIL Status is now **"Procedure completed"**. The regulation **entered into force on 27 Jul 2026** (third day after publication, its Art 4) — the file is closed |
-| **Latest text** | **Regulation (EU) 2026/1744** — the adopted, in-force act (OJ L, 2026/1744, 24 Jul 2026; consolidates the agreed text PE789.081, 13 May 2026) — [final act](sources/final-act/REG-2026-1744_digital-omnibus-ai_2026-07-24.pdf) · [agreed-text extracts](extracts/agreed/) · [register](sources/README.md) · [EUR-Lex ELI](http://data.europa.eu/eli/reg/2026/1744/oj) |
-| **As of** | **24 September 2026** — the file is **complete**: **Regulation (EU) 2026/1744** published in OJ L on 24 Jul 2026 (CELEX 32026R1744), **in force since 27 Jul 2026**. OEIL Status "Procedure completed". The only new procedural event since OJ publication is a post-adoption **Commission follow-up `SP(2026)09-01`** (01/09/2026) — non-substantive, no change to the enacted act ([TIMELINE](TIMELINE.md)). Operative OJ text now in hand (`sources/final-act/`) but not yet line-verified against the extracts (see watch-item) |
+| **Instruments** | **AI omnibus** (Reg (EU) [2026/1744](http://data.europa.eu/eli/reg/2026/1744/oj)); amends the **AI Act** (Reg (EU) [2024/1689](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02024R1689-20260727)), the aviation Regulation 2018/1139 and the Machinery Regulation 2023/1230. Procedure 2025/0359(COD) — [adopted text](extracts/adopted/CLAUDE.md) |
+| **Status** | **Adopted and in force** since 27 July 2026 (OJ L, 24 July 2026). What still moves is the detail: guidelines, implementing acts, standards and national law |
+| **Legal basis** | Article 114 TFEU |
+| **Applies / transposes from** | **27 July 2026**; new Article 5 prohibitions **2 December 2026**; high-risk rules **2 December 2027** (Annex III) and **2 August 2028** (Annex I) |
+| **Latest live workstream** | Implementation: **2 consultations open**, **3 texts awaited**, **5 final**, **1 standard cited** — [pipeline](docs/pipeline.md) · [what the act changed](docs/what-changed.md) |
+| **As of** | **28 December 2026** (= `data/tracker-state.yaml` `last_run`) |
 
-> Living snapshot — **not legal advice** ([`DISCLAIMER.md`](DISCLAIMER.md)). Procedure is sourced from
-> [`sources/`](sources/) + [`TIMELINE.md`](TIMELINE.md); the substance reflects the operative text of
-> PE789.081 in [`extracts/`](extracts/), which the adopted Regulation (EU) 2026/1744 consolidates —
-> verify against the OJ text before relying on it. **The omnibus is now in force (27 Jul 2026), so the
-> AI Act 2024/1689 is amended**: the Annex III high-risk application date is now **2 Dec 2027** (Annex I
-> **2 Aug 2028**) — the original 2 Aug 2026 high-risk start no longer applies.
+> Living snapshot — **not legal advice** ([`DISCLAIMER.md`](DISCLAIMER.md)). The act is sourced from the Official Journal, the
+> pipeline from the Commission and CEN-CENELEC JTC 21, the Dutch bill from internetconsultatie.nl and the Tweede Kamer.
+> A draft guideline is not the Commission's final view. Extracts are working transcriptions — verify before relying on them.
 
 ## One-line status
 
-Council and Parliament reached a **provisional political agreement on 7 May 2026** (negotiators'
-compromise 6 May; Coreper confirmed 13 May; IMCO/LIBE approved the text 2 Jun); the **EP adopted its
-1st-reading text `T10-0198/2026` on 16 Jun 2026** (debate 15 Jun), the plenary adoption of the agreed
-text PE789.081. The **Council adopted the act at 1st reading on 29 Jun 2026** (final green light,
-approving the EP position) — completing the procedure. The **final act was signed by the two Presidents
-on 8 Jul 2026** and **published in the Official Journal on 24 Jul 2026 as Regulation (EU) 2026/1744**
-(CELEX 32026R1744; OEIL Status "Procedure completed"). It **entered into force on 27 Jul 2026** (third
-day after publication) — comfortably before the 2 Aug 2026 AI Act high-risk backstop. The file is closed.
+The AI omnibus is **in force** since **27 July 2026**. The ban on nudifier and CSAM systems applies since **2 December 2026**;
+the high-risk rules follow on **2 December 2027** and **2 August 2028**. Most guidance is still in draft, and the
+**Netherlands has no supervisor** yet. History: [`TIMELINE.md`](TIMELINE.md).
 
 ## Where each institution stands
 
-### Commission — proposer
-- **Stage:** Proposal under negotiation closed; supporting the co-legislators through adoption.
-- **Latest act:** Press release IP/26/1024 welcoming the agreement (7 May 2026) — [register](sources/README.md) · [presscorner](https://ec.europa.eu/commission/presscorner/detail/en/ip_26_1024)
-- **Owner:** DG CNECT; Commissioner Valdis Dombrovskis.
-- **Position:** Proposed conditional postponement of high-risk dates, registration/bias-data easements, SME reliefs ([digest](docs/commission-proposal.md)); accepted the co-legislators' fixed dates, restored safeguards and the new Art 5 prohibition.
-- **Next:** Legal-linguistic finalisation complete (act in force 27 Jul 2026); post-adoption follow-up `SP(2026)09-01` filed 1 Sep 2026 (Commission response to the plenary text — no change to the enacted act); delegated/implementing acts under the new sectoral-interaction provisions follow.
+<!-- Post-adoption profile: Commission (guidelines, implementing and delegated acts), AI Office (enforcement, drafts),
+     Netherlands (implementing law + national supervisors). The co-legislators finished on 8 July 2026 and have no block here.
+     Format: docs/reporting-standard.md. Replace fields, do not append to them. -->
 
-### Council — co-legislator
-- **Stage:** **Adopted the act at 1st reading on 29 Jun 2026** (final green light, approving the EP position); the act was signed 8 Jul and **published as Regulation (EU) 2026/1744 on 24 Jul 2026** — Council's part done; procedure completed and closed.
-- **Latest act:** Council 1st-reading adoption of 2025/0359 (29 Jun 2026) — consilium press release — [register](sources/README.md) · [press release](https://www.consilium.europa.eu/en/press/press-releases/2026/06/29/artificial-intelligence-council-gives-final-green-light-to-simplify-and-streamline-rules/)
-- **Owner:** Cypriot presidency (until 30 Jun 2026 — adopted in its last week; Ireland from 1 Jul 2026); Telecom Working Party.
-- **Position:** Mandate ST 7322/26 (13 Mar 2026) set fixed application dates, added the nudifier/CSAM ban, restored registration and "strict necessity" — largely carried into the agreement ([positions](docs/institutional-positions.md)).
-- **Next:** None — the act was **signed on 8 Jul 2026** (authenticating draft final act `00030/2026/LEX`) and **published as Regulation (EU) 2026/1744 on 24 Jul 2026** (in force 27 Jul); implementing/delegated acts under the new sectoral-interaction provisions follow in due course.
+### European Commission — adopts guidelines, implementing acts and delegated acts
+- **Stage:** **Three implementing acts and the Article 50 guidelines are final**; the high-risk classification guidelines and the rules on AI Office proceedings are awaited — [pipeline](docs/pipeline.md#where-it-stands).
+- **Latest act:** Proposal for a **European Product Act**, COM(2026) 1184 (10 December 2026), which would amend the AI Act again — [pipeline](docs/pipeline.md#next-amendment) · [Oeil](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0390(COD)).
+- **Owner:** DG CNECT. Oeil records Commissioner Dombrovskis for this file; Executive Vice-President Virkkunen leads on the AI Act.
+- **Position:** The later high-risk dates give companies time to use standards and guidance. Only **one standard** is cited so far, for quality management — [standards](docs/pipeline.md#standards).
+- **Next:** Final **classification guidelines**, announced for the end of 2026 and not published yet; delegated acts under Article 2(13) by **2 August 2027**.
 
-### Parliament — co-legislator
-- **Stage:** **1st reading completed** — plenary adopted the agreed text as `T10-0198/2026` on 16 Jun 2026 (debate 15 Jun), following joint IMCO/LIBE committee approval (Rule 75(4), 2 Jun 2026). Parliament's part is done; the Council adopted at 1st reading on 29 Jun 2026.
-- **Latest act:** EP 1st-reading adoption of the agreed text — **T10-0198/2026** (16 Jun 2026), adopted **423/57/174** (Am 118, roll-call); the adopted text is PE789.081 — [register](sources/README.md) · [agreed-text extracts](extracts/agreed/) · [Oeil](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0359(COD))
-- **Owner:** Co-rapporteurs Arba Kokalari (EPP, SE) and Michael McNamara (Renew, IE), joint committee CJ40 (IMCO/LIBE).
-- **Position:** Negotiating position T10-0098/2026 adopted 569/45/23 (26 Mar); the 16 Jun 1st-reading text T10-0198/2026 adopts the trilogue compromise (423/57/174, roll-call) — securing the nudifier/CSAM ban, the restored (softened) Art 4 literacy duty, kept registration, shortened watermarking transition ([positions](docs/institutional-positions.md)).
-- **Next:** None pending in Parliament; the act was jointly **signed on 8 Jul 2026** (President of the EP + President of the Council) and **published as Regulation (EU) 2026/1744 on 24 Jul 2026** (in force 27 Jul).
+### AI Office — enforces for general-purpose AI and very large platforms, drafts the guidance
+- **Stage:** **Exclusive supervisor** for two groups: AI systems built on a provider's own general-purpose model, and AI in very large platforms and search engines (Article 75) — [provision](docs/provisions/governance-aioffice-art75.md).
+- **Latest act:** **Draft guidelines on the new Article 5 prohibitions** (2 December 2026, open to 8 January 2027) — [document](sources/commission/AIO-DRAFT-ADDENDUM-ART5_nudification-csam-guidelines_2026-12-02.pdf) · [consultation](https://digital-strategy.ec.europa.eu/en/consultations/consultation-draft-guidelines-prohibited-practices-ai-systems-generating-non-consensual-intimate).
+- **Owner:** AI Office, part of DG CNECT.
+- **Position:** The ban covers AI systems, **not upstream models**; a consent clause in the terms of service is not enough — [provision](docs/provisions/prohibitions-art5-nudifiers-csam.md#draft-guidelines).
+- **Next:** Final Article 5 guidelines and FRIA template; no date set. Its own procedural rules (Articles 75c and 75d) were planned for Q4 2026 and are not adopted.
+
+### Netherlands — implementing law and national supervisors
+- **Stage:** **Draft bill** (*Uitvoeringswet AI-verordening*), not submitted. **No supervisor is designated** — [page](docs/netherlands.md).
+- **Latest act:** The AP reports that it **cannot enforce the nudifier ban** under the AI Act yet (18 December 2026) — [the gap](docs/netherlands.md#enforcement-gap) · [AP](https://www.autoriteitpersoonsgegevens.nl/actueel/ap-wil-europese-aanpak-van-verboden-ai-uitkleedapps).
+- **Owner:** State Secretary Aerdts (Economic Affairs), with Interior. Ten supervisors are proposed; AP and RDI coordinate.
+- **Position:** No separate national ban on nudifier apps; it wants the AI Act effectively enforced first (Aanhangsel 737, 23 November 2026) — [internal](sources/member-states/AH-TK-737_nl-answer-deepfake-porn-nudifier_2026-11-23.pdf) · [source](https://zoek.officielebekendmakingen.nl/ah-1281565.html).
+- **Next:** The Raad van State is asked for advice, not before early 2027 according to the AP; submission to the Tweede Kamer is planned for Q2 2027.
 
 ### Advisory bodies & Member States
 
 | Body | Latest act (date) | Position |
 |---|---|---|
-| **EDPB–EDPS** | Joint Opinion 1/2026 (20 Jan 2026) — [digest](docs/advisory/edpb-edps-jo-1-2026.md) · [EDPB](https://www.edpb.europa.eu/our-work-tools/our-documents/edpbedps-joint-opinion/edpb-edps-joint-opinion-12026-proposal_en) | Simplification yes, deregulation no: keep "strict necessity", keep registration, minimise delay — largely followed |
-| **EESC** | Opinion CES3929/2025 (18 Mar 2026) — [digest](docs/advisory/eesc-ces-3929-2025.md) · [register](sources/README.md) | Mandatory consultation delivered |
-| **ECB** | Opinion CON/2026/10 (13 Mar 2026) — [digest](docs/advisory/ecb-con-2026-10.md) · [register](sources/README.md) | Technical opinion; no objection to the simplification approach |
-| **CofR** | Opinion CDR4240/2025 (7 May 2026) — [digest](docs/advisory/cofr-cdr-4240-2025.md) · [register](sources/README.md) | Own-initiative opinion; substance pending source text |
-| **Member States** | **NL** answer on the Art 5 nudifier/CSAM ban — *Aanhangsel* nr. 737 (23 Nov 2026) — [register](sources/README.md) · [positions](docs/member-state-positions.md) | No Council delegation-level splits on record; **NL (post-adoption):** reads the Art 5 nudifier ban broadly (any channel incl. gateways, open-weight models; "not part of the Omnibus negotiations"), AP intended enforcer, implementing law pending — [`docs/member-state-positions.md`](docs/member-state-positions.md) |
+| **EDPB–EDPS** | Joint Opinion 1/2026 (20 January 2026) — [digest](docs/advisory/edpb-edps-jo-1-2026.md) | Wanted strict necessity for bias data and registration kept; both are in the act. Joint guidelines with the Commission are still awaited |
+| **ECB** | Opinion CON/2026/10 (13 March 2026) — [digest](docs/advisory/ecb-con-2026-10.md) | No objection to simplification or the later dates; opinion on supervisory powers in the financial sector |
+| **EESC** | Opinion CES3929/2025 (18 March 2026) — [digest](docs/advisory/eesc-ces-3929-2025.md) | "A first step in the right direction"; wanted dates tied to the availability of standards. The act has fixed dates |
+| **CofR** | Opinion CDR4240/2025 (7 May 2026) — [digest](docs/advisory/cofr-cdr-4240-2025.md) | Asked for fixed dates; the act has them |
+| **Other Member States** | — | No published positions registered — [page](docs/member-state-positions.md) |
 
 ## Next milestones to watch
 
-- [x] **EP plenary 1st-reading vote** — **done 16 Jun 2026**: plenary adopted the agreed text as `T10-0198/2026` (debate 15 Jun) by **423/57/174** (Am 118, roll-call — [register](sources/README.md)). No divergence from PE789.081 (plenary adoption of the trilogue text)
-- [x] **Council formal adoption** — **done 29 Jun 2026**: Council adopted the act at 1st reading (final green light), approving the EP position, in the last week of the Cypriot presidency ([TIMELINE](TIMELINE.md) · [press release](https://www.consilium.europa.eu/en/press/press-releases/2026/06/29/artificial-intelligence-council-gives-final-green-light-to-simplify-and-streamline-rules/))
-- [x] **Signature of the final act** — **done 8 Jul 2026**: jointly signed by the Presidents of the EP and Council, authenticating the consolidated text (draft final act `00030/2026/LEX`, 3 Jul 2026); OEIL Status advanced to "Procedure completed, awaiting publication in Official Journal" ([TIMELINE](TIMELINE.md) · [Oeil](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0359(COD)))
-- [x] **OJ publication** — **done 24 Jul 2026**: published as **Regulation (EU) 2026/1744** (CELEX 32026R1744; OJ L, 2026/1744, 24.7.2026; [ELI](http://data.europa.eu/eli/reg/2026/1744/oj)); OEIL Status "Procedure completed" ([TIMELINE](TIMELINE.md) · [final act](sources/final-act/REG-2026-1744_digital-omnibus-ai_2026-07-24.pdf))
-- [x] **Entry into force** — **done 27 Jul 2026**: the third day following publication (Art 4); the AI Act 2024/1689 is now amended (Annex III high-risk date → 2 Dec 2027, Annex I → 2 Aug 2028; nudifier/CSAM ban and watermarking transition from 2 Dec 2026)
-- [x] **Threshold risk cleared** — adoption completed 29 Jun 2026 and publication 24 Jul 2026, comfortably before 2 Aug 2026; the original AI Act high-risk timeline (Annex III from 2 Aug 2026) is superseded
-- [ ] **Watch-item (now actionable):** line-verify the OJ operative text of (EU) 2026/1744 (now in hand, [`sources/final-act/`](sources/final-act/)) against the [agreed-text extracts](extracts/agreed/) — did legal-linguistic revision fix the drafting defects flagged there (the missing Article 75b that Art 75d cites, Art 4a paragraph numbering)? Note the entry-into-force clause renumbered Art 3 → **Art 4**; re-verify Art 4 (literacy) and the machinery equivalence clause ((EU) 2023/1230) against the adopted text
+- [ ] **Final guidelines on high-risk classification** (Article 6(5)); announced for the end of 2026 — [pipeline](docs/pipeline.md#awaited).
+- [ ] **Implementing regulation on AI Office proceedings** (Articles 75c and 75d) adopted; no date set — [pipeline](docs/pipeline.md#awaited).
+- [ ] **8 January 2027** — consultation on the draft Article 5 guidelines closes — [pipeline](docs/pipeline.md#open).
+- [ ] **13 January 2027** — Tweede Kamer committee debate; answers on enforcement of the ban were asked for before it — [page](docs/netherlands.md#in-the-tweede-kamer).
+- [ ] **15 January 2027** — feedback on the draft FRIA template closes — [pipeline](docs/pipeline.md#open).
+- [ ] **31 January 2027** — applications for the Dutch AI sandbox close — [page](docs/netherlands.md#where-it-stands).
+- [ ] **Netherlands — bill to the Raad van State**, then to the Tweede Kamer in Q2 2027 as planned — [page](docs/netherlands.md).
+- [ ] **1 August 2027** — guidelines on the overlap with product law due (Article 96(1)(g)).
+- [ ] **2 August 2027** — national sandboxes operational (Article 57(1)); delegated acts under Article 2(13) due.
+- [ ] **2 September 2027** — guidance on post-market monitoring due (Article 72(3)).
+- [ ] **2 December 2027** — high-risk rules apply to Annex III systems.
+- [ ] **28 January 2028** — notified bodies under Annex I, Section A, must have applied for designation (Article 43(3)).
+- [ ] **2 August 2028** — high-risk rules apply to Annex I systems.
+- [ ] **European Product Act** — Parliament appoints its rapporteur; Article 147 would amend the AI Act — [pipeline](docs/pipeline.md#next-amendment).
+
+Resolved milestones are in [`TIMELINE.md`](TIMELINE.md) and [`docs/triage/`](docs/triage/).
 
 ## What changed in the latest text vs earlier reporting
 
-Each row traces a provision **current law → Commission proposal (COM(2025) 836) → agreed text
-(PE789.081)** — the agreed text now being the adopted **Regulation (EU) 2026/1744** (in force 27 Jul
-2026), which consolidates it — so it is clear *which institution changed what*. This is the headline
-set; the full provision-by-provision table is in [`docs/what-changed.md`](docs/what-changed.md).
-Operative text: [extracts](extracts/) · positions: [`data/positions.csv`](data/positions.csv).
+The table reads **AI Act before 27 July 2026 → adopted act**. A second table, **consulted draft → final text**, follows once a
+draft guideline or implementing act in the register becomes final; so far none has.
 
-| Provision | Current law → Commission proposal (19 Nov 2025) | Agreed text (PE789.081, 13 May 2026) |
+| Provision | Current law | Adopted act |
 |---|---|---|
-| [**High-risk application dates (Art 6 / Annexes I+III)**](docs/provisions/high-risk-classification-and-dates.md) | *AI Act:* Annex III obligations apply **2 Aug 2026**, Annex I **2 Aug 2027**. **Commission** proposed a *conditional* mechanism (application tied to availability of standards/tools, with backstop dates — "up to 16 months") | **Fixed dates**: Annex III → **2 Dec 2027**, Annex I → **2 Aug 2028** (a Council-mandate change carried through). General application date of 2 Aug 2026 otherwise stands |
-| [**Art 5 prohibition — nudifiers / CSAM**](docs/provisions/prohibitions-art5-nudifiers-csam.md) | *Not in current law as such; NOT in the Commission proposal* | **New Art 5 ban** (EP + Council addition): AI systems generating CSAM or non-consensual intimate imagery; three-limb structure incl. providers where generation is "reasonably foreseeable and reproducible"; applies **2 Dec 2026**; fines up to €35m / 7% |
-| [**Registration (Art 49 / Annex VIII)**](docs/provisions/registration-art49.md) | *AI Act:* providers self-assessing Annex III systems as non-high-risk must register. **Commission** proposed to **scrap** that duty | **Restored** by both co-legislators (per EDPB/EDPS warning), with simplified information requirements (Annex VIII Section B) |
-| [**Special-category data for bias detection**](docs/provisions/bias-data-art4a.md) | *AI Act Art 10(5):* "strictly necessary", high-risk only. **Commission** proposed lowering to "necessary" and extending to all systems and deployers | **"Strict necessity" restored**; extension beyond high-risk only "by exception" (health/safety/fundamental-rights bias), explicitly no duty to detect bias |
-| [**Watermarking transition (Art 50(2))**](docs/provisions/transparency-art50-watermarking.md) | *AI Act:* applies 2 Aug 2026. **Commission** proposed a 6-month grace period (to 2 Feb 2027) for systems already on the market | Grace period **shortened to 4 months** — transition until **2 Dec 2026** (EP had pushed ~3 months) |
-| [**AI literacy (Art 4)**](docs/provisions/ai-literacy-art4.md) | *AI Act:* binding duty on providers/deployers (applies since 2 Feb 2025). **Commission** (and Council) wanted an encouragement framework led by Commission/Member States instead | **Obligation restored** on providers/deployers, lowered from "ensure a sufficient level" to *"take measures to **support the development**"* of AI literacy (verified against PE789.081); Commission/Member-State support + practical examples |
+| [**High-risk dates**](docs/provisions/high-risk-classification-and-dates.md) | 2 August 2026 (Annex III) and 2 August 2027 (Annex I) | **2 December 2027** and **2 August 2028**, fixed |
+| [**Prohibitions**](docs/provisions/prohibitions-art5-nudifiers-csam.md) | No rule on nudifiers or CSAM | **Banned** from 2 December 2026 |
+| [**AI literacy**](docs/provisions/ai-literacy-art4.md) | "ensure, to their best extent, a sufficient level" | "**take measures to support** the development" of literacy; no guaranteed level |
+| [**Bias data**](docs/provisions/bias-data-art4a.md) | High-risk providers only, strictly necessary | **Other systems and deployers too**, still strictly necessary |
+| [**Marking AI output**](docs/provisions/transparency-art50-watermarking.md) | From 2 August 2026 for all | Systems on the market before that date: **2 December 2026** |
+| [**Machinery**](docs/provisions/sectoral-annexi-interaction.md) | AI Act applies in full (Annex I, Section A) | **Section B**: AI rules come through the Machinery Regulation |
+| [**Supervision**](docs/provisions/governance-aioffice-art75.md) | AI Office competent beside national authorities | AI Office **exclusively** competent for two groups, with its own fines |
 
-**Full diff** (all provisions, with deep links to the operative text): [`docs/what-changed.md`](docs/what-changed.md).
+**Full diff** (every tracked provision, with deep links): [`docs/what-changed.md`](docs/what-changed.md).
