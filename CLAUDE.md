@@ -4,7 +4,8 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 > **Built from the [EU legislative-tracker template](https://github.com/frankdevlabs/eu-legislative-tracker-template).**
 > The file this repo follows is defined once in [`tracker.yaml`](tracker.yaml); identity values in the
-> static docs are filled from it by `python3 bootstrap.py` (safe to re-run after editing tracker.yaml).
+> static docs are filled from it by `python3 bootstrap.py`. **Do not run it again**: it takes no
+> options and overwrites `STATUS.md` with the empty template.
 
 ## What this repo is
 
