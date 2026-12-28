@@ -8,10 +8,9 @@
 > co-legislators changed. Source PDF:
 > [`../../sources/parliament/`](../../sources/parliament/).
 >
-> **Caveat:** this text is a *provisional political agreement*, pending legal-linguistic revision,
-> the plenary vote (indicative 15 Jun 2026) and Council adoption. Wording — including article
-> numbering of new provisions — may still change. Until OJ publication the unamended AI Act
-> 2024/1689 remains the law in force.
+> **Superseded.** The law in force is the Official Journal text, transcribed in
+> [`../adopted/`](../adopted/). Its [`CLAUDE.md`](../adopted/CLAUDE.md) lists every difference from
+> this agreed text. Quote from `../adopted/`; use this directory only to trace the negotiation.
 
 Before adding or editing any file in this directory, read
 [`../commission/_TRANSCRIPTION_GUIDE.md`](../commission/_TRANSCRIPTION_GUIDE.md) and

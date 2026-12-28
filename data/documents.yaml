@@ -312,8 +312,8 @@ documents:
     local: sources/parliament/PE-789081_consolidated-agreed-text_2026-05-13.pdf
     notes: >-
       THE consolidated politically-agreed text (44 pp), approved in IMCO/LIBE 2 Jun 2026 under
-      Rule 75(4). Pending legal-linguistic revision and the plenary vote — wording may still
-      change. Operative text: extracts/agreed/.
+      Rule 75(4). Superseded by the Official Journal text (REG-2026-1744); the differences are
+      listed in extracts/adopted/CLAUDE.md. Extracts: extracts/agreed/.
 
   - id: GEDA-A-2026-003414
     title: "Coreper letter confirming the interinstitutional agreement (EP record)"
@@ -370,28 +370,28 @@ documents:
       Published OJ C/2026/2285 of 15 Apr 2026. Digest: docs/advisory/ecb-con-2026-10.md.
 
   - id: CES-3929-2025
-    title: "EESC opinion on the Digital Omnibus on AI (CES3929/2025)"
+    title: "EESC opinion on the Digital Omnibus proposals COM(2025) 836 and COM(2025) 837 (CES3929/2025)"
     body: EESC
     date: 2026-03-18
     limite: false
-    url: https://www.eesc.europa.eu/en/our-work/opinions-information-reports/opinions
-    access: cite-only
+    url: http://data.europa.eu/eli/C/2026/3225/oj
+    celex: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52025AE3929
+    local: sources/advisory/CES-3929-2025_eesc-opinion_2026-03-18.pdf
     notes: >-
-      Mandatory consultation; opinion adopted 18 Mar 2026. No stable public PDF link found at
-      registration time — cited by document number. Digest: docs/advisory/eesc-ces-3929-2025.md.
+      Mandatory consultation. Adopted 18 March 2026 (194/0/0), rapporteur Willems, co-rapporteur
+      Pagliara; OJ C/2026/3225 of 2 July 2026. Digest: docs/advisory/eesc-ces-3929-2025.md.
 
   - id: CDR-4240-2025
-    title: "Committee of the Regions opinion on the Digital Omnibus on AI (CDR4240/2025)"
+    title: "Committee of the Regions opinion — Digital simplification and Data Union Strategy (CDR4240/2025)"
     body: CofR
     date: 2026-05-07
     limite: false
-    url: https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0359(COD)
-    access: cite-only
+    url: http://data.europa.eu/eli/C/2026/3469/oj
+    celex: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52025AR4240
+    local: sources/advisory/CDR-4240-2025_cofr-opinion_2026-05-07.pdf
     notes: >-
-      Own-initiative/referral opinion (CofR is not a mandatory consultee on this file), adopted at the
-      07 May 2026 plenary; listed under OEIL "Other institutions and bodies" for 2025/0359(COD). No
-      stable public PDF / OJ link at registration time (CELEX 52025AR4240 not yet published) — cited by
-      document number. Digest: docs/advisory/cofr-cdr-4240-2025.md.
+      Covers COM(2025) 835, 836 and 837. Adopted 7 May 2026, rapporteur-general Granfalk; OJ
+      C/2026/3469 of 24 July 2026. Digest: docs/advisory/cofr-cdr-4240-2025.md.
 
   # --- Member States -----------------------------------------------------------
   - id: AH-TK-737-2026
@@ -419,6 +419,114 @@ documents:
       (AP) is the intended authority for prohibited practices. Fully public (officielebekendmakingen.nl,
       no WAF). Routed to docs/member-state-positions.md.
 
+  - id: NL-UAIV-CONSULTATION
+    title: "Netherlands — draft Uitvoeringswet verordening artificiële intelligentie, consultation version"
+    body: Netherlands
+    date: 2026-04-20
+    limite: false
+    url: https://www.internetconsultatie.nl/uaiv/b1
+    local: sources/member-states/NL-UAIV_draft-implementing-bill_2026-04-20.pdf
+    notes: >-
+      Consulted by the Ministry of Economic Affairs (EZK); 30 public reactions. The explanatory
+      memorandum (document 15487 on the consultation page) says on p. 8 that it does not address
+      the omnibus. Not submitted to the Tweede Kamer.
+
+  - id: KST-22112-4318
+    title: "Netherlands — letter to the Tweede Kamer: Inrichting toezicht op de naleving van de AI-verordening"
+    body: Netherlands
+    date: 2026-04-20
+    limite: false
+    url: https://zoek.officielebekendmakingen.nl/kst-22112-4318.html
+    local: sources/member-states/KST-22112-4318_nl-supervision-ai-act_2026-04-20.pdf
+    notes: >-
+      Division of tasks per provision and sector. Footnote 1: omnibus changes are taken into the
+      bill where necessary and possible.
+
+  - id: KST-22112-4343
+    title: "Netherlands — letter to the Tweede Kamer: Akkoord Omnibus AI"
+    body: Netherlands
+    date: 2026-05-13
+    limite: false
+    url: https://zoek.officielebekendmakingen.nl/kst-22112-4343.html
+    local: sources/member-states/KST-22112-4343_nl-akkoord-omnibus-ai_2026-05-13.pdf
+    notes: >-
+      The cabinet is positive about the agreement.
+
+  - id: KST-22112-4223
+    title: "Netherlands — BNC-fiche Omnibus AI en Digitaal"
+    body: Netherlands
+    date: 2025-12-12
+    limite: false
+    url: https://zoek.officielebekendmakingen.nl/kst-22112-4223.html
+    local: sources/member-states/KST-22112-4223_nl-bnc-fiche_2025-12-12.pdf
+    notes: >-
+      Prefers fixed dates and a shorter delay for Annex III; objects to deleting the
+      registration duty.
+
+  - id: KST-34843-137
+    title: "Netherlands — letter to the Tweede Kamer: Aanpak seksuele deepfakes"
+    body: Netherlands
+    date: 2026-10-16
+    limite: false
+    url: https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Document(4f53e9ed-db88-4c8e-9c39-6ad54d408f0a)/resource
+    local: sources/member-states/KST-34843-137_nl-aanpak-seksuele-deepfakes_2026-10-16.docx
+    notes: >-
+      No separate national ban on nudifier apps; supervision of the EU ban goes through the
+      implementing bill.
+
+  - id: AP-UHT-UAIV
+    title: "Netherlands — Autoriteit Persoonsgegevens, implementation test on the draft AI Act implementing bill"
+    body: Netherlands
+    date: 2026-06-23
+    limite: false
+    url: https://autoriteitpersoonsgegevens.nl/system/files?file=2026-09%2FAP+UHT+Uitvoeringswet+AI-verordening+%2823.06.2026%29.pdf
+    local: sources/member-states/AP-UHT-UAIV_nl-ap-implementation-test_2026-06-23.pdf
+    notes: >-
+      Workable if the points raised are followed and funding is provided: EUR 9.7 million
+      (2027), 21.8 million (2028), 23.2 million (2029).
+
+  - id: AFM-UHT-UAIV
+    title: "Netherlands — Autoriteit Financiële Markten, implementation test on the draft AI Act implementing bill"
+    body: Netherlands
+    date: 2026-06-11
+    limite: false
+    url: https://www.afm.nl/~/profmedia/files/onderwerpen/uitvoeringstoetsen/uitvoeringstoets-verordening-artificiele-intelligentie.pdf
+    local: sources/member-states/AFM-UHT-UAIV_nl-afm-implementation-test_2026-06-11.pdf
+    notes: >-
+      Workable under conditions; objects to the division of tasks between AFM and DNB.
+
+  - id: AP-RAN-7
+    title: "Netherlands — Autoriteit Persoonsgegevens, Rapportage AI & Algoritmes Nederland, edition 7"
+    body: Netherlands
+    date: 2026-12-01
+    limite: false
+    url: https://www.autoriteitpersoonsgegevens.nl/system/files?file=2026-12%2FRapportage+AI+en+Algoritmes+Nederland+%28RAN%29+7+-+dec+2026.pdf
+    access: link-only
+    notes: >-
+      Dated December 2026 without a day. Expects the bill to go to the Raad van State not before
+      early 2027.
+
+  - id: AP-NEWS-2026-12-18
+    title: "Netherlands — Autoriteit Persoonsgegevens: AP wil Europese aanpak van verboden AI-uitkleedapps"
+    body: Netherlands
+    date: 2026-12-18
+    limite: false
+    url: https://www.autoriteitpersoonsgegevens.nl/actueel/ap-wil-europese-aanpak-van-verboden-ai-uitkleedapps
+    access: link-only
+    notes: >-
+      First notification since the ban: 19 websites and 8 AI models.
+
+  - id: KV-2026Z28146
+    title: "Netherlands — written questions (Kathmann) on enforcing the ban on nudifier apps"
+    body: Netherlands
+    date: 2026-12-10
+    limite: false
+    url: https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Document(0d77d7e1-ab8e-4e96-88a5-40afe186a25e)/resource
+    local: sources/member-states/KV-2026Z28146_nl-questions-enforcement-nudifier-ban_2026-12-10.pdf
+    notes: >-
+      Not answered on 28 December 2026; answer asked for before the committee debate of 13
+      January 2027.
+
   # --- Final act (Official Journal) --------------------------------------------
   - id: REG-2026-1744
     title: "Regulation (EU) 2026/1744 of the European Parliament and of the Council of 8 July 2026 amending Regulations (EU) 2024/1689, (EU) 2018/1139 and (EU) 2023/1230 as regards the simplification of the implementation of harmonised rules on artificial intelligence (Digital Omnibus on AI)"
@@ -429,13 +537,180 @@ documents:
     celex: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1744
     local: sources/final-act/REG-2026-1744_digital-omnibus-ai_2026-07-24.pdf
     notes: >-
-      THE ADOPTED, IN-FORCE AMENDING REGULATION — the terminal document of the procedure. Published in
-      OJ L, 2026/1744, 24 Jul 2026 (ELI reg/2026/1744/oj); signed at Strasbourg 8 Jul 2026 (Metsola /
-      Council presidency); EP file PE/30/2026/REV/1. Enters into force on the third day following
-      publication — 27 Jul 2026 — per its Article 4. Consolidates the agreed text PE789.081
-      (extracts/agreed/); article numbering shifted in the legal-linguistic finalisation (the
-      entry-into-force clause is Article 4 here vs Article 3 in PE789.081). The title confirms the act
-      also amends the Machinery Regulation (EU) 2023/1230, in addition to the AI Act 2024/1689 and
-      aviation Regulation 2018/1139. Operative text in hand (sources/final-act/) but NOT yet
-      line-verified against the extracts — see the STATUS.md watch-item. OJ PDF retrieved via the shared
-      blocked-doc fetcher (EUR-Lex legal-content is AWS-WAF-blocked to plain curl/WebFetch).
+      The adopted act. Signed at Strasbourg 8 July 2026, published in OJ L 2026/1744 of 24 July
+      2026, in force since 27 July 2026 (Article 4). EP file PE/30/2026/REV/1. Amends the AI Act,
+      the aviation Regulation 2018/1139 and the Machinery Regulation 2023/1230. Transcribed in
+      extracts/adopted/ and checked against the PDF; differences from the agreed text PE789.081 are
+      listed in extracts/adopted/CLAUDE.md.
+
+  # --- Implementing acts, corrigenda and consolidated text (Official Journal) ---
+  - id: REG-2026-1755
+    title: "Commission Implementing Regulation (EU) 2026/1755 of 20 July 2026 on detailed arrangements for the conduct of certain proceedings by the Commission pursuant to Regulation (EU) 2024/1689"
+    body: Commission
+    date: 2026-07-21
+    limite: false
+    url: http://data.europa.eu/eli/reg_impl/2026/1755/oj
+    local: sources/commission/REG-2026-1755_implementing-regulation-gpai-proceedings_2026-07-21.pdf
+    notes: >-
+      Legal basis Articles 92(6) and 101(6). Covers models only, not the Article 75 to 75d
+      regime for AI systems. In force on the twentieth day after publication.
+
+  - id: DEC-2026-2274
+    title: "Commission Implementing Decision (EU) 2026/2274 of 12 October 2026 — reference of harmonised standard EN 18286:2026"
+    body: Commission
+    date: 2026-10-14
+    limite: false
+    url: http://data.europa.eu/eli/dec_impl/2026/2274/oj
+    local: sources/commission/DEC-2026-2274_harmonised-standard-en-18286_2026-10-14.pdf
+    notes: >-
+      Gives presumption of conformity with Article 17 within the limits set in the decision.
+      Standardisation request C(2025) 3871 of 23 June 2025.
+
+  - id: REG-2026-2487
+    title: "Commission Implementing Regulation (EU) 2026/2487 of 10 November 2026 on AI regulatory sandboxes"
+    body: Commission
+    date: 2026-11-11
+    limite: false
+    url: http://data.europa.eu/eli/reg_impl/2026/2487/oj
+    local: sources/commission/REG-2026-2487_implementing-regulation-sandboxes_2026-11-11.pdf
+    notes: >-
+      Legal basis Article 58(1). National sandboxes by 2 August 2027. Participation is free for
+      SMEs, including start-ups; SMCs get priority access to an AI Office sandbox. In force on
+      the twentieth day after publication.
+
+  - id: REG-2026-1744-R01-DE
+    title: "Corrigendum to Regulation (EU) 2026/1744 (German version only), OJ L, 2026/90810"
+    body: Parliament and Council
+    date: 2026-09-29
+    limite: false
+    url: http://data.europa.eu/eli/reg/2026/1744/corrigendum/2026-09-29/oj
+    local: sources/final-act/REG-2026-1744-R01_corrigendum-de_2026-09-29.pdf
+    notes: >-
+      Article 6(1b): "Unbeschadet des Absatzes 1a" becomes "Ungeachtet des Absatzes 1a". The
+      English and Dutch versions already read "Notwithstanding" and "Niettegenstaande".
+
+  - id: CONSLEG-2024-1689-20260727
+    title: "Consolidated text of Regulation (EU) 2024/1689 as at 27 July 2026"
+    body: Publications Office
+    date: 2026-07-27
+    limite: false
+    url: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02024R1689-20260727
+    local: sources/final-act/CONSLEG-2024-1689_consolidated-ai-act_2026-07-27.pdf
+    notes: >-
+      Documentation tool without legal effect; the Official Journal texts are authentic. A
+      consolidated Machinery Regulation of the same date also exists (02023R1230-20260727).
+
+  # --- Commission: guidelines, codes, drafts and new proposals after adoption -----
+  - id: C-2026-6005
+    title: "Guidelines on the implementation of the transparency obligations for certain AI systems under Article 50 of Regulation (EU) 2024/1689"
+    body: Commission
+    date: 2026-11-12
+    limite: false
+    url: http://data.europa.eu/eli/C/2026/6005/oj
+    local: sources/commission/C-2026-6005_guidelines-art50-transparency_2026-11-12.pdf
+    notes: >-
+      Published 20 July 2026, adopted as C(2026) 7702 final on 5 November 2026, OJ C/2026/6005
+      of 12 November 2026. Para 153: the transition to 2 December 2026 covers Article 50(2)
+      only, for systems placed on the market before 2 August 2026.
+
+  - id: COP-TRANSPARENCY-2026
+    title: "Code of Practice on Transparency of AI-Generated Content"
+    body: Commission
+    date: 2026-06-10
+    limite: false
+    url: https://digital-strategy.ec.europa.eu/en/policies/code-practice-ai-generated-content
+    local: sources/commission/COP-TRANSPARENCY-2026_code-of-practice_2026-06-10.pdf
+    notes: >-
+      Final version 10 June 2026; Commission opinion 8 July 2026; AI Board 9 July 2026. Supports
+      compliance with Article 50(2) and (4); simplified routes for SMEs and SMCs.
+
+  - id: AIO-DRAFT-ADDENDUM-ART5
+    title: "Draft Addendum to the Guidelines on prohibited artificial intelligence practices, in relation to AI systems generating non-consensual intimate material and child sexual abuse material"
+    body: Commission
+    date: 2026-12-02
+    limite: false
+    url: https://digital-strategy.ec.europa.eu/en/consultations/consultation-draft-guidelines-prohibited-practices-ai-systems-generating-non-consensual-intimate
+    local: sources/commission/AIO-DRAFT-ADDENDUM-ART5_nudification-csam-guidelines_2026-12-02.pdf
+    notes: >-
+      Draft of the AI Office, 34 pp, not an official Commission position. Will supplement
+      C(2025) 5052 final of 29 July 2025. Consultation 2 December 2026 to 8 January 2027, 22:00
+      CET.
+
+  - id: AIO-DRAFT-FRIA-TEMPLATE
+    title: "Draft Explanatory Notice and template for the fundamental rights impact assessment under Article 27(5) of Regulation (EU) 2024/1689"
+    body: Commission
+    date: 2026-11-16
+    limite: false
+    url: https://digital-strategy.ec.europa.eu/en/news/commission-seeks-feedback-draft-template-fundamental-rights-impact-assessment-under-ai-act
+    local: sources/commission/AIO-DRAFT-FRIA-TEMPLATE_fria-template_2026-11-16.pdf
+    notes: >-
+      Draft of the AI Office, 13 pp, not adopted or endorsed by the Commission. Uses the new
+      application date of 2 December 2027.
+
+  - id: AIO-DRAFT-CLASSIFICATION-1
+    title: "Draft Commission guidelines on the classification of high-risk AI systems — part 1, general principles"
+    body: Commission
+    date: 2026-05-19
+    limite: false
+    url: https://digital-strategy.ec.europa.eu/en/library/draft-commission-guidelines-classification-high-risk-ai-systems
+    local: sources/commission/AIO-DRAFT-CLASSIFICATION-1_general_2026-05-19.pdf
+    notes: >-
+      Consultation closed 23 July 2026 (extended from 23 June). Final version not published on
+      28 December 2026.
+
+  - id: AIO-DRAFT-CLASSIFICATION-2
+    title: "Draft Commission guidelines on the classification of high-risk AI systems — part 2, Article 6(1) and Annex I"
+    body: Commission
+    date: 2026-05-19
+    limite: false
+    url: https://digital-strategy.ec.europa.eu/en/library/draft-commission-guidelines-classification-high-risk-ai-systems
+    local: sources/commission/AIO-DRAFT-CLASSIFICATION-2_annex-i_2026-05-19.pdf
+    notes: >-
+      Written before Article 6(1a) to (1c) was adopted; check its account of "safety component"
+      against the amended text.
+
+  - id: AIO-DRAFT-CLASSIFICATION-3
+    title: "Draft Commission guidelines on the classification of high-risk AI systems — part 3, Article 6(2) and Annex III"
+    body: Commission
+    date: 2026-05-19
+    limite: false
+    url: https://digital-strategy.ec.europa.eu/en/library/draft-commission-guidelines-classification-high-risk-ai-systems
+    local: sources/commission/AIO-DRAFT-CLASSIFICATION-3_annex-iii_2026-05-19.pdf
+    notes: >-
+      148 pp. Same consultation as part 1.
+
+  - id: ARES-2026-9589403
+    title: "Draft Commission Implementing Regulation on arrangements for the conduct of certain proceedings pursuant to Article 75c and Article 75d of Regulation (EU) 2024/1689"
+    body: Commission
+    date: 2026-10-12
+    limite: false
+    url: https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/19292-AI-Act-Implementing-Act-Articles-75c-75d_en
+    local: sources/commission/ARES-2026-9589403_draft-implementing-regulation-75c-75d_2026-10-12.pdf
+    notes: >-
+      Legal basis Articles 75c(8) and 75d(3): access to the file, confidentiality, limitation
+      periods. Feedback 12 October to 9 November 2026, 42 contributions. Adoption planned for Q4
+      2026; not adopted on 28 December 2026.
+
+  - id: COM-2026-1184
+    title: "Proposal for a Regulation establishing rules for product compliance, accreditation and market surveillance (European Product Act)"
+    body: Commission
+    date: 2026-12-10
+    limite: false
+    url: https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0390(COD)
+    access: link-only
+    notes: >-
+      Article 147 amends the AI Act: new Articles 3a, 47a, 88a and 88b, changes to among others
+      Articles 16, 22 to 24, 31, 33, 41, 48 and 54, and deletion of Articles 32, 35, 39, 47, 83
+      and 74(1). It does not list Articles 4, 4a, 5, 6, 50, 57 to 60a, 75 to 75d or 113. Also
+      amends the Machinery Regulation. Text via Cellar:
+      http://publications.europa.eu/resource/cellar/3dd1f232-f486-11f1-a9c0-01aa75ed71a1.0001.03/DOC_1
+
+  - id: AIO-DRAFT-ART73
+    title: "Draft guidance and reporting template on serious AI incidents (Article 73)"
+    body: Commission
+    date: 2025-09-26
+    limite: false
+    url: https://digital-strategy.ec.europa.eu/en/consultations/ai-act-commission-issues-draft-guidance-and-reporting-template-serious-ai-incidents-and-seeks
+    access: link-only
+    notes: >-
+      No final version found on 28 December 2026.

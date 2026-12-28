@@ -58,17 +58,52 @@
 |---|---|---|---|---|
 | `EDPB-EDPS-JO-1-2026` | EDPB–EDPS Joint Opinion 1/2026 on the Digital Omnibus proposals | 2026-01-20 | `sources/edpb-edps/` | [EDPB](https://www.edpb.europa.eu/our-work-tools/our-documents/edpbedps-joint-opinion/edpb-edps-joint-opinion-12026-proposal_en) |
 | `CON-2026-0010` | ECB opinion CON/2026/10 (OJ C/2026/2285) | 2026-03-13 | `sources/advisory/` | [EUR-Lex](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52026AB0010) |
-| `CES-3929-2025` | EESC opinion (CES3929/2025) | 2026-03-18 | cite-only | [EESC opinions](https://www.eesc.europa.eu/en/our-work/opinions-information-reports/opinions) |
-| `CDR-4240-2025` | CofR opinion (CDR4240/2025) | 2026-05-07 | cite-only | [OEIL](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0359(COD)) |
+| `CES-3929-2025` | EESC opinion on both omnibus proposals (194/0/0; OJ C/2026/3225) | 2026-03-18 | `sources/advisory/` | [ELI](http://data.europa.eu/eli/C/2026/3225/oj) |
+| `CDR-4240-2025` | CofR opinion on the digital simplification package (OJ C/2026/3469) | 2026-05-07 | `sources/advisory/` | [ELI](http://data.europa.eu/eli/C/2026/3469/oj) |
 
 ## Member States
 
 | ID | Title | Date | Hosted file | Provenance |
 |---|---|---|---|---|
 | `AH-TK-737-2026` | **NL** — government answer (Van Weel) to written questions on deepfake porn of female politicians: scope + enforcement of the new AI Act Art 5 nudifier/CSAM ban | 2026-11-23 | `sources/member-states/` | [officielebekendmakingen.nl](https://zoek.officielebekendmakingen.nl/ah-1281565.html) |
+| `NL-UAIV-CONSULTATION` | **NL** — draft AI Act implementing bill, consulted 20 April to 1 June 2026 | 2026-04-20 | `sources/member-states/` | [internetconsultatie.nl](https://www.internetconsultatie.nl/uaiv/b1) |
+| `KST-22112-4318` | **NL** — cabinet letter proposing ten market surveillance authorities | 2026-04-20 | `sources/member-states/` | [zoek.officielebekendmakingen.nl](https://zoek.officielebekendmakingen.nl/kst-22112-4318.html) |
+| `KST-22112-4343` | **NL** — cabinet letter on the agreement of 7 May 2026 | 2026-05-13 | `sources/member-states/` | [zoek.officielebekendmakingen.nl](https://zoek.officielebekendmakingen.nl/kst-22112-4343.html) |
+| `KST-22112-4223` | **NL** — first cabinet position on both omnibus proposals | 2025-12-12 | `sources/member-states/` | [zoek.officielebekendmakingen.nl](https://zoek.officielebekendmakingen.nl/kst-22112-4223.html) |
+| `KST-34843-137` | **NL** — cabinet letter on sexual deepfakes | 2026-10-16 | `sources/member-states/` | [gegevensmagazijn.tweedekamer.nl](https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Document%284f53e9ed-db88-4c8e-9c39-6ad54d408f0a%29/resource) |
+| `AP-UHT-UAIV` | **NL** — AP implementation test on the draft bill | 2026-06-23 | `sources/member-states/` | [autoriteitpersoonsgegevens.nl](https://autoriteitpersoonsgegevens.nl/system/files?file=2026-09%2FAP+UHT+Uitvoeringswet+AI-verordening+%2823.06.2026%29.pdf) |
+| `AFM-UHT-UAIV` | **NL** — AFM implementation test on the draft bill | 2026-06-11 | `sources/member-states/` | [afm.nl](https://www.afm.nl/~/profmedia/files/onderwerpen/uitvoeringstoetsen/uitvoeringstoets-verordening-artificiele-intelligentie.pdf) |
+| `AP-RAN-7` | **NL** — AP report on AI and algorithms, December 2026 | 2026-12-01 | link-only | [autoriteitpersoonsgegevens.nl](https://www.autoriteitpersoonsgegevens.nl/system/files?file=2026-12%2FRapportage+AI+en+Algoritmes+Nederland+%28RAN%29+7+-+dec+2026.pdf) |
+| `AP-NEWS-2026-12-18` | **NL** — AP on the nudifier ban: no enforcement powers yet | 2026-12-18 | link-only | [autoriteitpersoonsgegevens.nl](https://www.autoriteitpersoonsgegevens.nl/actueel/ap-wil-europese-aanpak-van-verboden-ai-uitkleedapps) |
+| `KV-2026Z28146` | **NL** — parliamentary questions on enforcing the nudifier ban | 2026-12-10 | `sources/member-states/` | [gegevensmagazijn.tweedekamer.nl](https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Document%280d77d7e1-ab8e-4e96-88a5-40afe186a25e%29/resource) |
 
 ## Final act (Official Journal)
 
 | ID | Title | Date | Hosted file | Provenance |
 |---|---|---|---|---|
 | `REG-2026-1744` | **Regulation (EU) 2026/1744** — Digital Omnibus on AI, the adopted in-force act (amending the AI Act 2024/1689, aviation 2018/1139 and machinery 2023/1230); OJ L, 2026/1744, 24.7.2026; signed 8 Jul 2026 | 2026-07-24 | `sources/final-act/` | [EUR-Lex ELI](http://data.europa.eu/eli/reg/2026/1744/oj) · [CELEX 32026R1744](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1744) |
+
+## Implementing acts, corrigenda and consolidated text
+
+| ID | Title | Date | Hosted file | Provenance |
+|---|---|---|---|---|
+| `REG-2026-1755` | Implementing Regulation on proceedings against providers of general-purpose AI models | 2026-07-21 | `sources/commission/` | [data.europa.eu](http://data.europa.eu/eli/reg_impl/2026/1755/oj) |
+| `DEC-2026-2274` | First harmonised standard under the AI Act: EN 18286:2026, quality management system | 2026-10-14 | `sources/commission/` | [data.europa.eu](http://data.europa.eu/eli/dec_impl/2026/2274/oj) |
+| `REG-2026-2487` | Implementing Regulation with common rules for AI regulatory sandboxes | 2026-11-11 | `sources/commission/` | [data.europa.eu](http://data.europa.eu/eli/reg_impl/2026/2487/oj) |
+| `REG-2026-1744-R01-DE` | Corrigendum to the act, German only | 2026-09-29 | `sources/final-act/` | [data.europa.eu](http://data.europa.eu/eli/reg/2026/1744/corrigendum/2026-09-29/oj) |
+| `CONSLEG-2024-1689-20260727` | Consolidated AI Act, including the omnibus changes | 2026-07-27 | `sources/final-act/` | [eur-lex.europa.eu](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02024R1689-20260727) |
+
+## Commission: guidelines, codes, drafts and new proposals
+
+| ID | Title | Date | Hosted file | Provenance |
+|---|---|---|---|---|
+| `C-2026-6005` | **Final** guidelines on the Article 50 transparency duties | 2026-11-12 | `sources/commission/` | [data.europa.eu](http://data.europa.eu/eli/C/2026/6005/oj) |
+| `COP-TRANSPARENCY-2026` | **Final** voluntary code on marking and labelling AI-generated content | 2026-06-10 | `sources/commission/` | [digital-strategy.ec.europa.eu](https://digital-strategy.ec.europa.eu/en/policies/code-practice-ai-generated-content) |
+| `AIO-DRAFT-ADDENDUM-ART5` | Draft guidelines on the new Article 5(1)(ba), (bb), (1a) and (1b) prohibitions; consultation open until 8 January 2027 | 2026-12-02 | `sources/commission/` | [digital-strategy.ec.europa.eu](https://digital-strategy.ec.europa.eu/en/consultations/consultation-draft-guidelines-prohibited-practices-ai-systems-generating-non-consensual-intimate) |
+| `AIO-DRAFT-FRIA-TEMPLATE` | Draft template for the fundamental rights impact assessment; feedback until 15 January 2027 | 2026-11-16 | `sources/commission/` | [digital-strategy.ec.europa.eu](https://digital-strategy.ec.europa.eu/en/news/commission-seeks-feedback-draft-template-fundamental-rights-impact-assessment-under-ai-act) |
+| `AIO-DRAFT-CLASSIFICATION-1` | Draft guidelines on high-risk classification, part 1 (general) | 2026-05-19 | `sources/commission/` | [digital-strategy.ec.europa.eu](https://digital-strategy.ec.europa.eu/en/library/draft-commission-guidelines-classification-high-risk-ai-systems) |
+| `AIO-DRAFT-CLASSIFICATION-2` | Draft guidelines on high-risk classification, part 2 (Annex I) | 2026-05-19 | `sources/commission/` | [digital-strategy.ec.europa.eu](https://digital-strategy.ec.europa.eu/en/library/draft-commission-guidelines-classification-high-risk-ai-systems) |
+| `AIO-DRAFT-CLASSIFICATION-3` | Draft guidelines on high-risk classification, part 3 (Annex III) | 2026-05-19 | `sources/commission/` | [digital-strategy.ec.europa.eu](https://digital-strategy.ec.europa.eu/en/library/draft-commission-guidelines-classification-high-risk-ai-systems) |
+| `ARES-2026-9589403` | Draft implementing regulation on AI Office proceedings (Articles 75c and 75d); feedback closed 9 November 2026 | 2026-10-12 | `sources/commission/` | [ec.europa.eu](https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/19292-AI-Act-Implementing-Act-Articles-75c-75d_en) |
+| `COM-2026-1184` | Proposal for a European Product Act, 2026/0390(COD); Article 147 would amend the AI Act again | 2026-12-10 | link-only | [oeil.europarl.europa.eu](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0390%28COD%29) |
+| `AIO-DRAFT-ART73` | Draft guidance on serious-incident reporting; consultation closed 7 November 2025 | 2025-09-26 | link-only | [digital-strategy.ec.europa.eu](https://digital-strategy.ec.europa.eu/en/consultations/ai-act-commission-issues-draft-guidance-and-reporting-template-serious-ai-incidents-and-seeks) |
