@@ -1,23 +1,33 @@
-# Summary — what this file does
+# Summary — what this act does
 
-The **Digital Omnibus on AI** ("AI Omnibus", file 2025/0359 (COD), proposal COM(2025) 836 of
-19 November 2025) amends the **AI Act** (Regulation (EU) 2024/1689) before most of its high-risk
-rules ever start applying, plus makes technical AI-related changes to the aviation Regulation (EU)
-2018/1139. It is the AI half of the Commission's Digital Omnibus simplification package — the
-data/privacy half (COM(2025) 837, file 2025/0360 (COD)) is a separate, slower file tracked in the
-sibling repo.
+The **Digital Omnibus on AI** ("AI omnibus") is **Regulation (EU) 2026/1744**, file 2025/0359 (COD). It changes the **AI Act**
+(Regulation (EU) 2024/1689) before most of the high-risk rules apply. It also changes the aviation Regulation 2018/1139 and the
+Machinery Regulation 2023/1230.
 
-The headline, as politically agreed on 7 May 2026: the high-risk obligations are **postponed**
-(stand-alone Annex III systems to **2 December 2027**, AI embedded in regulated products under
-Annex I to **2 August 2028**), while the AI Act's architecture — risk tiers, GPAI rules, AI Office —
-stays intact. In exchange for the delay, the co-legislators **added protections** the Commission had
-not proposed: a new Article 5 **ban on "nudification" apps and AI-generated child sexual abuse
-material** (applying 2 December 2026), restored registration duties, the restored "strict necessity"
-standard for using sensitive data in bias detection, and only a short (4-month) transition for
-watermarking synthetic content. SME reliefs are extended to small mid-caps, the AI Office gains
-enforcement powers, and double conformity assessment is removed for machinery products under an
-equivalence clause.
+**Where it stands.** The AI omnibus is **in force** since **27 July 2026**. The ban on nudifier and CSAM systems applies since
+**2 December 2026**; the high-risk rules follow on **2 December 2027** and **2 August 2028**. Most guidance is still in draft, and the
+**Netherlands has no supervisor** yet. Details: [`STATUS.md`](../STATUS.md).
 
-The file was fast-tracked to get into the Official Journal **before 2 August 2026**, when the
-original high-risk timeline would bite. Where it stands right now: `STATUS.md`. Detail per theme:
-[`provisions/`](provisions/). What actually changed vs the proposal: [`what-changed.md`](what-changed.md).
+**What gets later or lighter**
+
+- **High-risk rules** apply later: Annex III systems from 2 December 2027, AI in regulated products (Annex I) from 2 August 2028.
+- **AI literacy:** companies must support the literacy of their staff. They no longer have to ensure a sufficient level.
+- **Small mid-caps** (companies just above the SME limit) get the reliefs that SMEs have.
+- **Machinery** gets its AI rules through the Machinery Regulation, not through the AI Act directly.
+
+**What gets stricter or is new**
+
+- **Ban on "nudifier" systems** and on systems that make child sexual abuse material (Article 5).
+- **AI Office:** the exclusive supervisor for AI systems on a provider's own general-purpose model and for AI in very large platforms
+  and search engines. It can inspect and fine.
+
+**What stays**
+
+- The structure of the AI Act: risk levels, rules for general-purpose models, national supervision.
+- **Registration** of systems a provider considers not high-risk. The Commission wanted to scrap it.
+- **Strict necessity** for the use of sensitive data against bias. More parties may now use such data.
+- **Transparency** duties of Article 50 since 2 August 2026. Only older systems had until 2 December 2026 to mark their output.
+
+The other half of the package, on data, privacy and cybersecurity (2025/0360 (COD)), is a separate file in a sibling repo.
+
+More: [what changed per provision](what-changed.md) · [pipeline](pipeline.md) · [Netherlands](netherlands.md) · [provision pages](provisions/).

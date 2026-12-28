@@ -9,6 +9,7 @@
 | Date | Event | Source |
 |---|---|---|
 | 2025-11-19 | **Commission proposal COM(2025) 836 final adopted** — Digital Omnibus on AI, presented as part of the Digital Omnibus package (with the data/cyber proposal COM(2025) 837, the European Business Wallets proposal and the Digital Fitness Check) | [register](sources/README.md) · [digest](docs/commission-proposal.md) |
+| 2025-12-16 | **Commission proposes the medical-devices revision**, COM(2025) 1023, 2025/0404(COD): Article 4 would move medical devices from Section A to Section B of Annex I | [EUR-Lex](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52025PC1023) |
 | 2025-11-20 | Proposal transmitted to the Council (**ST 15708/25**) | [register](sources/README.md) |
 | 2025-12-03 | JURI appoints rapporteur for opinion (Lagodinsky) | [Oeil](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0359(COD)) |
 | 2025-12-12 | **Netherlands — first cabinet position** (BNC-fiche, Kamerstuk 22112 nr. 4223): prefers fixed dates and a shorter delay for Annex III; objects to deleting the registration duty | [register](sources/README.md) |
@@ -40,6 +41,7 @@
 | 2026-05-13 | **Netherlands — cabinet letter "Akkoord Omnibus AI"** (Kamerstuk 22112 nr. 4343): positive about the agreement | [register](sources/README.md) |
 | 2026-05-18 | Council press release 299/26 updated with the presidency letter to the EP (first-reading agreement) | [register](sources/README.md) |
 | 2026-05-19 | **Draft Commission guidelines on high-risk classification**, three parts; consultation until 23 July 2026 | [register](sources/README.md) |
+| 2026-05-20 | **First Commission review of Article 5 and Annex III** (Article 112(1)), COM(2026) 234: the existing bans do not cover nudifier and CSAM systems; no amendment proposed | [EUR-Lex](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52026DC0234) |
 | 2026-06-02 | **IMCO/LIBE approve the negotiated text in committee** (Rule 75(4)), referring to PE789.081 and GEDA/A/(2026)003414 | [Oeil](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0359(COD)) |
 | 2026-06-09 | Telecommunications Council: the presidency mentions the May agreement on the AI omnibus; the file is not on the agenda | [IEU Monitoring](https://ieu-monitoring.com/editorial/main-results-of-the-eu-telecommunications-council-on-9-june-2026/1243080/) |
 | 2026-06-10 | **Code of Practice on Transparency of AI-Generated Content** published in final form; Commission opinion 8 July, AI Board 9 July | [register](sources/README.md) |
@@ -69,6 +71,7 @@
 | 2026-12-02 | **Draft guidelines on the new Article 5 prohibitions**; consultation until 8 January 2027 | [register](sources/README.md) |
 | 2026-12-09 | **Netherlands — sandbox opens**: AP and RDI start the Dutch AI Regulatory Sandbox (DARS); applications until 31 January 2027 | [AP](https://www.autoriteitpersoonsgegevens.nl/actueel/toezichthouders-bieden-begeleiding-bij-innovatieve-ai-ontwikkeling) |
 | 2026-12-10 | **Commission proposes the European Product Act**, COM(2026) 1184, 2026/0390(COD): Article 147 would amend the AI Act again | [Oeil](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0390(COD)) |
+| 2026-12-16 | **Parliament adopts its negotiating position on medical devices**, T10-0433/2026: keeps the move to Section B of Annex I | [Parliament](https://www.europarl.europa.eu/doceo/document/TA-10-2026-0433_EN.html) · [Oeil](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0404(COD)) |
 | 2026-12-18 | **Netherlands — AP reports it cannot yet enforce the nudifier ban** under the AI Act; first notification covers 19 websites and 8 AI models | [AP](https://www.autoriteitpersoonsgegevens.nl/actueel/ap-wil-europese-aanpak-van-verboden-ai-uitkleedapps) |
 
 ### Upcoming (dates set by law)

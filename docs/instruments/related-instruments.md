@@ -1,33 +1,40 @@
 # Amended instruments
 
-This file amends two regulations (per [`tracker.yaml`](../../tracker.yaml) `instruments`):
+The act amends **three regulations**, all in force in their amended form since 27 July 2026.
 
-## AI Act — Regulation (EU) 2024/1689
+| Instrument | Where in the act | What changes |
+|---|---|---|
+| **AI Act**, Regulation (EU) 2024/1689 — [consolidated](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02024R1689-20260727) | Article 1 | The main subject; see below |
+| **Aviation**, Regulation (EU) 2018/1139 | Article 2 | AI requirements count in seven more articles — [page](../provisions/aviation-reg-2018-1139.md) |
+| **Machinery**, Regulation (EU) 2023/1230 — [consolidated](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02023R1230-20260727) | Article 3 | The Commission adds AI requirements by delegated act — [page](../provisions/sectoral-annexi-interaction.md) |
 
-The substantive target. Article 1 of the omnibus carries the amendments as numbered points; this
-repo's analysis is organised by theme in [`../provisions/`](../provisions/):
-[application dates](../provisions/high-risk-classification-and-dates.md) ·
-[Art 5 ban](../provisions/prohibitions-art5-nudifiers-csam.md) ·
-[Art 4 literacy](../provisions/ai-literacy-art4.md) ·
+## AI Act, per theme
+
+[Dates and classification](../provisions/high-risk-classification-and-dates.md) ·
+[prohibitions](../provisions/prohibitions-art5-nudifiers-csam.md) ·
+[AI literacy](../provisions/ai-literacy-art4.md) ·
 [bias data](../provisions/bias-data-art4a.md) ·
 [registration](../provisions/registration-art49.md) ·
-[transparency](../provisions/transparency-art50-watermarking.md) ·
+[marking AI output](../provisions/transparency-art50-watermarking.md) ·
 [sandboxes](../provisions/sandboxes-testing-art57.md) ·
-[governance](../provisions/governance-aioffice-art75.md) ·
-[SMC](../provisions/smc-simplifications.md) ·
-[Annex I interaction](../provisions/sectoral-annexi-interaction.md).
+[AI Office](../provisions/governance-aioffice-art75.md) ·
+[small companies](../provisions/smc-simplifications.md) ·
+[product law](../provisions/sectoral-annexi-interaction.md)
 
-The AI Act's architecture (risk-based approach, four risk tiers, GPAI track, AI Office) is **not**
-reopened. Until the omnibus is in the OJ, the unamended AI Act remains the law in force.
+The structure of the AI Act did not change: risk levels, rules for general-purpose models, national supervision.
 
-## EASA Basic Regulation — Regulation (EU) 2018/1139 (aviation)
+## Referred to, not amended
 
-Article 2 of the omnibus; technical integration of the AI Act high-risk requirements into the
-aviation safety framework. → [`../provisions/aviation-reg-2018-1139.md`](../provisions/aviation-reg-2018-1139.md)
+- **GDPR**, Regulation (EU) 2016/679: bias data and consent. The sibling proposal 2025/0360 (COD) would amend it; tracked separately.
+- **Digital Services Act**, Regulation (EU) 2022/2065: defines the very large platforms that the AI Office supervises.
+- **Directive 2011/93/EU** on child sexual abuse: defines the material in the new ban.
+- **Cyber Resilience Act**, Regulation (EU) 2024/2847: presumption of conformity in Article 42(3).
 
-## Referenced, not amended
+## Proposed next amendment
 
-The new Art 5 prohibition interfaces with CSAM law; the bias-data provision interfaces with the
-**GDPR (2016/679)**; the machinery equivalence clause interfaces with the **Machinery Regulation**;
-AI Office competence over VLOPs/VLOSEs references the **DSA**. None of these instruments is amended
-by this file — the GDPR is amended by the *sibling* file 2025/0360 (COD), tracked separately.
+- **Medical devices**, COM(2025) 1023, 2025/0404 (COD): would move medical devices to Section B of Annex I. Parliament has its
+  negotiating position since 16 December 2026.
+- **European Product Act**, COM(2026) 1184, 2026/0390 (COD): would amend the AI Act and the Machinery Regulation. Proposed on
+  10 December 2026.
+
+Details: [pipeline](../pipeline.md#next-amendment).

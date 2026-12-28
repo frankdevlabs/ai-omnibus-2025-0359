@@ -12,7 +12,7 @@
 # --- Identity ---------------------------------------------------------------
 file_id: "2025/0359 (COD)"                # interinstitutional file number + procedure type
 short_name: "Digital Omnibus on AI (AI Omnibus)"
-strand: "Targeted amendments to the AI Act 2024/1689: postponed high-risk application dates (Annex III -> 2 Dec 2027, Annex I -> 2 Aug 2028), new Art 5 nudifier/CSAM prohibition, Art 50(2) watermarking transition, registration & bias-data rules, SMC simplifications, Annex I sectoral interaction, AI Office powers; plus technical amendments to aviation Regulation 2018/1139"
+strand: "Targeted amendments to the AI Act 2024/1689: postponed high-risk application dates (Annex III -> 2 Dec 2027, Annex I -> 2 Aug 2028), new Art 5 nudifier/CSAM prohibition, Art 50(2) watermarking transition, registration & bias-data rules, SMC simplifications, Annex I sectoral interaction, AI Office powers; plus amendments to the aviation Regulation 2018/1139 and the Machinery Regulation 2023/1230"
 
 proposal:
   id: "COM(2025) 836"                     # Commission proposal id (without "final")
@@ -36,6 +36,7 @@ legal_bases: ["Article 114 TFEU"]         # OLP per Article 294 TFEU
 instruments:
   - { name: "AI Act", celex: "2024/1689" }
   - { name: "EASA Basic Regulation (aviation)", celex: "2018/1139" }
+  - { name: "Machinery Regulation", celex: "2023/1230" }
 
 # The per-version operative-text file set under extracts/. EACH text version
 # gets one file per slice so `git diff` between versions lines up.
@@ -54,13 +55,13 @@ extract_slices:
   - sandboxes-testing-art57          # regulatory sandboxes (deadline 2 Aug 2027), real-world testing
   - governance-aioffice-art75        # AI Office exclusive powers (GPAI-built systems, VLOPs/VLOSEs), enforcement tools
   - smc-simplifications              # SME reliefs extended to small mid-caps
-  - sectoral-annexi-interaction      # Annex I product law: machinery equivalence clause, delegated/implementing acts
+  - sectoral-annexi-interaction      # Annex I product law: machinery to Section B (Reg 2023/1230), Art 2(13) limitation, delegated acts
   - application-dates                # amended application/transition dates (Art 111/113 of the AI Act)
   - aviation-reg-2018-1139           # Article 2 of the omnibus: Regulation (EU) 2018/1139 amendments
   - final-provisions                 # entry into force, remaining horizontal points
   - recitals
 
-# OLP actor skeleton for STATUS.md "Where each institution stands".
+# Co-legislators: finished with the signature on 8 July 2026. Kept as a record; STATUS.md has no block for them.
 co_legislators:
   council:
     config: "Telecom Working Party; Cyprus presidency until 30 Jun 2026, Ireland from 1 Jul 2026"
@@ -69,7 +70,7 @@ co_legislators:
     committees_opinion: ["JURI", "CULT", "TRAN"]  # ITRE and BUDG gave no opinion
 
 # Advisory bodies that must be / have been consulted (drives the STATUS advisory table).
-advisory_bodies: ["EDPB-EDPS", "EESC", "ECB"]
+advisory_bodies: ["EDPB-EDPS", "EESC", "ECB", "CofR"]
 
 # ============================================================================
 # Watchlist — the sources the daily tracker monitors. Consumed by
@@ -77,13 +78,17 @@ advisory_bodies: ["EDPB-EDPS", "EESC", "ECB"]
 # "[tracker]" issue to its `affects` list). The same mapping must be mirrored in
 # the cron prompt (~/law-tracker/prompt-ai-omnibus.md) — keep the two in sync.
 #
-# Stage note (Jul 2026): file FULLY ADOPTED and CLOSED. All three threshold
-# events are done — EP 1st-reading text T10-0198/2026 (16 Jun 2026), Council
-# 1st-reading adoption (29 Jun 2026), OJ publication as Regulation (EU) 2026/1744
-# (OJ L, 24 Jul 2026; CELEX 32026R1744; in force 27 Jul 2026). OEIL Status
-# "Procedure completed". No live stage. The watchlist is now in post-adoption
-# monitoring only: watch for a corrigendum, a new regulation number, or
-# implementing/delegated acts under the new sectoral-interaction provisions.
+# Stage: ADOPTED. Regulation (EU) 2026/1744, OJ L 24 Jul 2026, in force 27 Jul 2026. The watchlist
+# follows the implementation: guidelines, implementing and delegated acts, standards, corrigenda, the
+# next amendments and the Dutch implementing law.
+#
+# Retired on 28 Dec 2026 (procedure closed or source dead); IDs are not reused:
+#   T1-02 Cellar notice of the proposal · T1-03 EUR-Lex procedure page · T1-04 ST 9247/2026 ·
+#   T1-05 Legislative Train · T1-06 proposal library page · T1-07 A10-0073/2026 · T1-08 Joint Opinion
+#   page · T1-12/13/14 IMCO, LIBE, JURI listings · T2-04 IEU Monitoring feed
+#
+# T1-15 to T1-26 are item lists from `~/law-tracker/lib/ai_act_watch.py <name>`: the run compares each
+# `ref` with `seen_refs` in data/tracker-state.yaml; the page itself is not hashed.
 # ============================================================================
 watchlist:
   sources:
@@ -95,70 +100,14 @@ watchlist:
       url: "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0359(COD)"
       document_id: OEIL-2025-0359
       affects: [STATUS.md, TIMELINE.md]
-      notes: "PRIMARY watch: plenary vote (indicative 15 Jun 2026), adopted-text T-number, Council adoption, OJ reference all land here first."
-    T1-02:
-      tier: T1
-      kind: institutional
-      label: "EUR-Lex Cellar — Commission proposal (CELEX 52025PC0836)"
-      url: "https://publications.europa.eu/resource/celex/52025PC0836"
-      document_id: COM-2025-836
-      affects: [extracts/commission/, STATUS.md, TIMELINE.md]
-      notes: "Machine-readable fallback for AWS-WAF-blocked EUR-Lex pages. Base text rarely changes."
-    T1-03:
-      tier: T1
-      kind: institutional
-      label: "EUR-Lex — procedure page 2025/359 (adoption + OJ publication)"
-      url: "https://eur-lex.europa.eu/procedure/EN/2025_359"
-      affects: [STATUS.md, TIMELINE.md]
-      notes: "EUR-Lex bot-blocks (202/WAF); prefer the Cellar endpoint T1-02 when this fails. Watch for the final regulation number (EU) 2026/xxxx and OJ link; entry into force = OJ + 3 days."
-    T1-04:
-      tier: T1
-      kind: institutional
-      label: "Council register — ST 9247/2026 (Coreper confirmation / future docs on the file)"
-      url: "https://data.consilium.europa.eu/doc/document/ST-9247-2026-INIT/en/pdf"
-      document_id: ST-9247-2026
-      affects: [extracts/, docs/provisions/, STATUS.md, TIMELINE.md, docs/institutional-positions.md, data/positions.csv]
-      notes: "Watch for the Council 1st-reading adoption docs (PE-CONS text, 'I/A' item note, voting result). LIMITE texts 404 on the live register — fall back to national-parliament records or press mirrors."
-    T1-05:
-      tier: T1
-      kind: institutional
-      label: "EP Legislative Train — Digital Omnibus on AI"
-      url: "https://www.europarl.europa.eu/legislative-train/package-digital-package/file-digital-omnibus-on-ai"
-      affects: [STATUS.md, TIMELINE.md, docs/institutional-positions.md]
-      notes: >-
-        europarl.europa.eu bot-blocks non-browser clients (HTTP 202/AWS-WAF) — a 202 here is by-design,
-        not a health failure. File status is tracked via T1-01 (OEIL) / T1-02 (Cellar). The file is
-        adopted (Regulation (EU) 2026/1744, in force 27 Jul 2026); the train page no longer advances.
-    T1-06:
-      tier: T1
-      kind: institutional
-      label: "Commission digital-strategy — Digital Omnibus on AI proposal library page"
-      url: "https://digital-strategy.ec.europa.eu/en/library/digital-omnibus-ai-regulation-proposal"
-      document_id: COM-2025-836
-      affects: [sources/, STATUS.md, docs/commission-proposal.md]
-    T1-07:
-      tier: T1
-      kind: institutional
-      label: "EP plenary documents — texts adopted feed (TA)"
-      url: "https://www.europarl.europa.eu/doceo/document/A-10-2026-0073_EN.html"
-      document_id: A10-0073-2026
-      affects: [STATUS.md, TIMELINE.md, extracts/]
-      notes: "Report page links forward to the plenary outcome; after the vote, register the adopted TA text and diff it against PE789.081. doceo bot-blocks non-browser clients (HTTP 202/AWS-WAF) — a 202 here is by-design, not a health failure; the report operative text is already committed (A10-0073-2026, sources/parliament/)."
-    T1-08:
-      tier: T1
-      kind: institutional
-      label: "EDPB — EDPB/EDPS Joint Opinion 1/2026 page"
-      url: "https://www.edpb.europa.eu/our-work-tools/our-documents/edpbedps-joint-opinion/edpb-edps-joint-opinion-12026-proposal_en"
-      document_id: EDPB-EDPS-JO-1-2026
-      affects: [docs/advisory/, docs/institutional-positions.md]
-      notes: "Opinion published 21 Jan 2026, already committed (sources/edpb-edps/) and digested (docs/advisory/edpb-edps-jo-1-2026.md); no new output expected. The EDPB site intermittently returns an AWS-WAF challenge (HTTP 403/202) to non-browser clients — transient and non-blocking, substance already captured."
+      notes: "Closed procedure. Watch for a corrigendum procedure or a follow-up document."
     T1-09:
       tier: T1
       kind: institutional
       label: "AI Act implementation timeline (FLI tracker)"
       url: "https://artificialintelligenceact.eu/implementation-timeline/"
       affects: [STATUS.md, docs/provisions/]
-      notes: "Secondary-but-fast mirror of the amended application dates once the omnibus is adopted."
+      notes: "Secondary mirror of the application dates."
     T1-10:
       tier: T1
       kind: institutional
@@ -175,53 +124,91 @@ watchlist:
         RSS, newest-first. Tweede Kamer Kamervragen on the AI-Act Omnibus (AI-verordening simplification):
         kv-tk-… = question, ah-tk-… = Aanhangsel answer. Niche feed. Dutch-language scope rule: in-scope ONLY
         if the item concerns the AI-Act file 2025/0359, NOT solely the data-protection Omnibus 2025/0360.
-        As of Jun 2026 no Kamervraag specifically targets 2025/0359. Filter on the <description> line.
-    T1-12:
+        Questions on applying the changed AI Act (nudifier ban, supervisors) are in scope. Filter on the <description> line.
+    T1-15:
       tier: T1
       kind: institutional
-      label: "EP IMCO committee — documents (joint lead; draft reports / tabled amendments)"
-      url: "https://www.europarl.europa.eu/committees/en/imco/documents/latest-documents"
-      affects: [extracts/parliament/, docs/provisions/, docs/institutional-positions.md, STATUS.md, TIMELINE.md, data/positions.csv]
-      notes: >-
-        IMCO is joint lead (joint IMCO/LIBE; co-rapporteur Arba Kokalari, EPP/SE). A draft report / tabled
-        amendments → parliament-text playbook → hand off to transcribe-parliament-extract. Confirm the
-        document concerns THIS file 2025/0359 (the AI-Act Omnibus), NOT the sibling data-file 2025/0360,
-        on the doc itself (not the listing summary). doceo bot-blocks the PDF/DOCX (HTTP 202/WAF): the
-        listing confirms metadata; operative text needs a browser download or non-WAF mirror.
-        RETIRED on adoption (health #66, 2026-10-16): 2025/0359 is fully adopted as Reg (EU) 2026/1744,
-        so no live IMCO stage remains — the auto-pause (since 2026-09-24) is terminal, not a block to
-        resume. seen_refs preserved; the page still hosts the live sibling 2025/0360, so the URL stays.
-    T1-13:
+      label: "Cellar — acts, corrigenda and proposals on the AI Act, 2026/1744 and 2023/1230"
+      url: "https://publications.europa.eu/webapi/rdf/sparql"
+      affects: [docs/pipeline.md, docs/instruments/related-instruments.md, STATUS.md, TIMELINE.md, data/documents.yaml]
+      notes: "ai_act_watch.py cellar. Implementing and delegated acts, corrigenda, consolidated texts, proposals to amend. A corrigendum counts only when it touches the English or Dutch text of 2026/1744, or an article the omnibus changed."
+    T1-16:
       tier: T1
       kind: institutional
-      label: "EP LIBE committee — documents (joint lead; draft reports / tabled amendments)"
-      url: "https://www.europarl.europa.eu/committees/en/libe/documents/latest-documents"
-      affects: [extracts/parliament/, docs/provisions/, docs/institutional-positions.md, STATUS.md, TIMELINE.md, data/positions.csv]
-      notes: >-
-        LIBE is joint lead (joint IMCO/LIBE; co-rapporteur Michael McNamara, Renew/IE). A draft report /
-        tabled amendments → parliament-text playbook → hand off to transcribe-parliament-extract. Confirm
-        the document concerns THIS file 2025/0359 (the AI-Act Omnibus), NOT the sibling data-file
-        2025/0360, on the doc itself (not the listing summary). doceo bot-blocks the PDF/DOCX (HTTP
-        202/WAF): the listing confirms metadata; operative text needs a browser download or non-WAF mirror.
-        RETIRED on adoption (health #66, 2026-10-16): 2025/0359 is fully adopted as Reg (EU) 2026/1744,
-        so no live LIBE stage remains — the auto-pause (since 2026-09-24) is terminal, not a block to
-        resume. seen_refs preserved; the page still hosts the live sibling 2025/0360, so the URL stays.
-    T1-14:
+      label: "Commission digital-strategy — library, AI items"
+      url: "https://digital-strategy.ec.europa.eu/en/library"
+      affects: [docs/pipeline.md, docs/provisions/, STATUS.md, TIMELINE.md, data/documents.yaml]
+      notes: "ai_act_watch.py ds-library. Draft and final guidelines, templates, codes of practice."
+    T1-17:
       tier: T1
       kind: institutional
-      label: "EP JURI committee — documents (opinion; draft opinions / amendments)"
-      url: "https://www.europarl.europa.eu/committees/en/juri/documents/latest-documents"
-      affects: [extracts/parliament/, docs/provisions/, docs/institutional-positions.md, STATUS.md, TIMELINE.md, data/positions.csv]
-      notes: >-
-        JURI is the opinion-giving committee on this file. A draft opinion / tabled amendments →
-        parliament-text playbook → hand off to transcribe-parliament-extract. Confirm the document
-        concerns THIS file 2025/0359 (the AI-Act Omnibus), NOT the sibling data-file 2025/0360, on the
-        doc itself (not the listing summary; the same JURI page also lists 2025/0360 draft opinions).
-        doceo bot-blocks the PDF/DOCX (HTTP 202/WAF): the listing confirms metadata; operative text needs
-        a browser download or non-WAF mirror.
-        RETIRED on adoption (health #66, 2026-10-16): 2025/0359 is fully adopted as Reg (EU) 2026/1744,
-        so no live JURI stage remains — the auto-pause (since 2026-09-24) is terminal, not a block to
-        resume. seen_refs preserved; the page still hosts the live sibling 2025/0360, so the URL stays.
+      label: "Commission digital-strategy — news, AI items"
+      url: "https://digital-strategy.ec.europa.eu/en/news"
+      affects: [docs/pipeline.md, STATUS.md, TIMELINE.md]
+      notes: "ai_act_watch.py ds-news."
+    T1-18:
+      tier: T1
+      kind: institutional
+      label: "Commission digital-strategy — consultations, AI items"
+      url: "https://digital-strategy.ec.europa.eu/en/consultations"
+      affects: [docs/pipeline.md, STATUS.md, TIMELINE.md]
+      notes: "ai_act_watch.py ds-consultations. May be empty. A new consultation needs a row in the Open table of the pipeline page with a full closing date."
+    T1-19:
+      tier: T1
+      kind: institutional
+      label: "Have your say — implementing act on Articles 75c and 75d"
+      url: "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/19292"
+      affects: [docs/pipeline.md, docs/provisions/governance-aioffice-art75.md, STATUS.md, TIMELINE.md]
+      notes: "ai_act_watch.py hys-75c. Watch for adoption. The raw JSON holds staff contact data: use the script output, never commit the JSON."
+    T1-20:
+      tier: T1
+      kind: institutional
+      label: "CEN-CENELEC JTC 21 — standards published or cited"
+      url: "https://jtc21.eu/"
+      affects: [docs/pipeline.md, STATUS.md, TIMELINE.md]
+      notes: "ai_act_watch.py standards. Citation in the Official Journal gives presumption of conformity; confirm it in the implementing decision."
+    T1-21:
+      tier: T1
+      kind: institutional
+      label: "EDPB — news, AI items"
+      url: "https://www.edpb.europa.eu/feed/news_en"
+      affects: [docs/advisory/, docs/pipeline.md, STATUS.md, TIMELINE.md]
+      notes: "ai_act_watch.py edpb. May be empty. The joint guidelines with the Commission on the AI Act and the GDPR are awaited."
+    T1-22:
+      tier: T1
+      kind: institutional
+      label: "OEIL — European Product Act, 2026/0390(COD)"
+      url: "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0390(COD)"
+      affects: [docs/pipeline.md, docs/instruments/related-instruments.md, STATUS.md, TIMELINE.md]
+      notes: "ai_act_watch.py product-act. In scope only for Article 147 (AI Act)."
+    T1-23:
+      tier: T1
+      kind: institutional
+      label: "OEIL — medical devices, 2025/0404(COD)"
+      url: "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0404(COD)"
+      affects: [docs/pipeline.md, docs/provisions/sectoral-annexi-interaction.md, STATUS.md, TIMELINE.md]
+      notes: "ai_act_watch.py medical-devices. In scope only for Article 4 (Annex I to the AI Act)."
+    T1-24:
+      tier: T1
+      kind: institutional
+      label: "Tweede Kamer — documents on the AI-verordening"
+      url: "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/"
+      affects: [docs/netherlands.md, STATUS.md, TIMELINE.md]
+      notes: "ai_act_watch.py tk. Implementing bill, letters, motions, and the open question 2026Z28146."
+    T1-25:
+      tier: T1
+      kind: institutional
+      label: "Raad van State — advice on AI"
+      url: "https://www.raadvanstate.nl/adviezen/?zoeken=true&zoeken_term=artifici%C3%ABle+intelligentie"
+      affects: [docs/netherlands.md, STATUS.md, TIMELINE.md]
+      notes: "ai_act_watch.py rvs. Advice on the Uitvoeringswet AI-verordening is awaited."
+    T1-26:
+      tier: T1
+      kind: institutional
+      label: "Autoriteit Persoonsgegevens — news, AI items"
+      url: "https://www.autoriteitpersoonsgegevens.nl/rss"
+      affects: [docs/netherlands.md, STATUS.md, TIMELINE.md]
+      notes: "ai_act_watch.py ap. May be empty."
     # --- Tier 2: stakeholder / analysis -------------------------------------
     T2-01:
       tier: T2
@@ -248,13 +235,6 @@ watchlist:
       label: "EDRi — feed"
       url: "https://edri.org/feed/"
       affects: [docs/stakeholders.md, docs/fault-lines.md]
-    T2-04:
-      tier: T2
-      kind: stakeholder
-      label: "INSIGHT EU MONITORING — RSS"
-      url: "https://ieu-monitoring.com/feed"
-      affects: [STATUS.md, TIMELINE.md, docs/institutional-positions.md]
-      notes: "Workaround for Consilium's browser-check bot-block: mirrors Council meeting outcomes/main results. Filter on AI Act / Digital Omnibus on AI / 2025/0359 keywords; the Council formal-adoption signal may surface here first. URL must have NO trailing slash: /feed/ is Cloudflare/Wordfence-blocked (503, later 403 'Just a moment...'), while /feed serves the RSS (200, application/rss+xml) to a plain curl and is the endpoint the feed itself advertises as atom:link rel=self. The 2026-08-04 auto-pause was this trailing slash, not an outage (same root cause as digital-omnibus issue #118)."
     T2-05:
       tier: T2
       kind: stakeholder

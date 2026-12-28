@@ -1,39 +1,70 @@
-# What changed — full provision-by-provision diff
+# What changed — full provision-by-provision comparison
 
-> The comprehensive companion to `STATUS.md`'s "What changed" summary — the **authority on what
-> moved**. For every tracked provision it traces **current law → Commission proposal → agreed text
-> (PE789.081)**, so it is clear *which institution changed what*. One row per provision in
-> [`data/positions.csv`](../data/positions.csv).
-
-Why this page exists: widely-reported "features of the proposal" are routinely added by
-co-legislators (the Art 5 ban was never in the Commission text) or reversed in negotiation (three
-Commission easements did not survive). The agreed text is now enacted — published as **Regulation (EU)
-2026/1744** (OJ, 24 Jul 2026), in force **27 Jul 2026** — so the amended AI Act 2024/1689 dates below
-are now law.
-
-**How to read each row.** The **provision** cell links to its analysis page in
-[`provisions/`](provisions/); substantive cells end with a deep link into the operative text — the
-**Commission** column into [`extracts/commission/`](../extracts/commission/), the **agreed** column
-into [`extracts/agreed/`](../extracts/agreed/). State the **current-law baseline AND the proposal
-separately**. Working transcriptions — **verify against the authoritative source**.
+The companion to the "What changed" table in [`STATUS.md`](../STATUS.md): every tracked provision, **AI Act before 27 July 2026 →
+adopted act** ([Regulation (EU) 2026/1744](http://data.europa.eu/eli/reg/2026/1744/oj)). The same rows are in
+[`data/positions.csv`](../data/positions.csv). The first cell links to the analysis, the last to the adopted text. Extracts are working
+transcriptions: verify against the Official Journal.
 
 ## AI Act (Regulation (EU) 2024/1689)
 
-| Provision | Current law → Commission proposal | Agreed text (PE789.081, 13 May 2026) |
+| Provision | Current law | Adopted act |
 |---|---|---|
-| [**High-risk dates (Art 6, Annexes I+III)**](provisions/high-risk-classification-and-dates.md) | *AI Act:* Annex III applies 2 Aug 2026, Annex I 2 Aug 2027. **Commission:** conditional mechanism tied to standards availability, backstop dates ("up to 16 months"). [Commission extract](../extracts/commission/COM-2025-836_application-dates.md) | **Fixed dates: Annex III → 2 Dec 2027, Annex I → 2 Aug 2028** (Council-mandate change). Safety-component definition narrowed. [Agreed extract](../extracts/agreed/PE-789081_application-dates.md) |
-| [**Art 5 ban — nudifiers/CSAM**](provisions/prohibitions-art5-nudifiers-csam.md) | *Not in current law; NOT in the Commission proposal* | **New three-limb prohibition** (market-placement with purpose / without safeguards incl. "reasonably foreseeable and reproducible" provider limb / deployer use); applies **2 Dec 2026**; top fine band €35m / 7%. [Agreed extract](../extracts/agreed/PE-789081_prohibitions-art5.md) |
-| [**AI literacy (Art 4)**](provisions/ai-literacy-art4.md) | *AI Act:* providers/deployers "ensure a sufficient level" (applies since 2 Feb 2025). **Commission:** replace with Commission/Member-State encouragement framework. [Commission extract](../extracts/commission/COM-2025-836_ai-literacy-art4.md) | Duty **restored on providers/deployers** at the lower *"take measures to support the development"* standard + no-guarantee clause + Commission/Member-State support duties (verified; pending legal-linguistic revision). [Agreed extract](../extracts/agreed/PE-789081_ai-literacy-art4.md) |
-| [**Bias data (Art 10(5) / new Art 4a)**](provisions/bias-data-art4a.md) | *AI Act:* "strictly necessary", high-risk only. **Commission:** "necessary", all systems + deployers. [Commission extract](../extracts/commission/COM-2025-836_bias-data-art4a.md) | **"Strict necessity" restored**; beyond high-risk only by exception (health/safety/fundamental rights); no detection duty. [Agreed extract](../extracts/agreed/PE-789081_bias-data-art4a.md) |
-| [**Registration (Art 49 / Annex VIII)**](provisions/registration-art49.md) | *AI Act:* self-assessed non-high-risk Annex III systems must register. **Commission:** scrap the duty. [Commission extract](../extracts/commission/COM-2025-836_registration-art49-annexviii.md) | **Restored** with simplified Annex VIII Section B requirements. [Agreed extract](../extracts/agreed/PE-789081_registration-art49-annexviii.md) |
-| [**Watermarking (Art 50(2))**](provisions/transparency-art50-watermarking.md) | *AI Act:* applies 2 Aug 2026. **Commission:** 6-month grace to 2 Feb 2027 for systems already on the market. [Commission extract](../extracts/commission/COM-2025-836_transparency-art50.md) | **4-month transition to 2 Dec 2026**; other Art 50 duties unchanged from 2 Aug 2026. [Agreed extract](../extracts/agreed/PE-789081_transparency-art50.md) |
-| [**Sandboxes / testing (Art 57)**](provisions/sandboxes-testing-art57.md) | *AI Act:* national sandbox by 2 Aug 2026. **Commission:** flexibility measures. [Commission extract](../extracts/commission/COM-2025-836_sandboxes-testing-art57.md) | National sandbox deadline → **2 Aug 2027**; real-world testing broadened to Annex I systems; possibility of an EU-level AI Office sandbox (Art 57(3a) — **no date in the text**, the "from 2028" in secondary reporting is not in PE789.081); post-market-monitoring flexibility. [Agreed extract](../extracts/agreed/PE-789081_sandboxes-testing-art57.md) |
-| [**SME/SMC reliefs**](provisions/smc-simplifications.md) | *AI Act:* SME accommodations. **Commission:** extend simplified documentation/QMS. [Commission extract](../extracts/commission/COM-2025-836_smc-simplifications.md) | Extended to **small mid-caps** (definitions per Rec 2003/361/EC and Rec (EU) 2025/1099 in the operative text; "2025/3500/EC" appears only as a recital citation quirk). [Agreed extract](../extracts/agreed/PE-789081_smc-simplifications.md) |
-| [**Annex I sectoral interaction**](provisions/sectoral-annexi-interaction.md) | *AI Act:* embedded AI under both AI Act + sectoral law. **Commission:** coherence adjustments. [Commission extract](../extracts/commission/COM-2025-836_sectoral-annexi-interaction.md) | **Machinery equivalence clause** removes double conformity; delegated/implementing-act empowerments for other sectors; operator-guidance duty. EP's Annex-I-Section-A deletion did **not** make it. [Agreed extract](../extracts/agreed/PE-789081_sectoral-annexi-interaction.md) |
-| [**Governance / AI Office (Art 75)**](provisions/governance-aioffice-art75.md) | *AI Act:* AI Office supervises GPAI; national authorities supervise systems. | AI Office gains **partly exclusive competence** (same-provider GPAI systems; AI in VLOPs/VLOSEs) + investigation/inspection/commitment/fining tools; national authorities keep law enforcement, border, justice, financial institutions. [Agreed extract](../extracts/agreed/PE-789081_governance-aioffice-art75.md) |
+| [**High-risk dates** (Art 113)](provisions/high-risk-classification-and-dates.md) | Annex III from 2 August 2026, Annex I from 2 August 2027 | **2 December 2027** and **2 August 2028**, fixed — [text](../extracts/adopted/REG-2026-1744_application-dates.md#point-31--article-113-application-dates) |
+| [**Older high-risk systems** (Art 111(2))](provisions/high-risk-classification-and-dates.md) | Exempt if on the market before 2 August 2026 and not significantly changed | Same exemption, tied to the **new dates**; public authorities still by 2 August 2030 — [text](../extracts/adopted/REG-2026-1744_application-dates.md#point-30--article-111-transition) |
+| [**Safety component** (Arts 3(14), 6)](provisions/high-risk-classification-and-dates.md) | Every safety component in an Annex I product that needs third-party assessment | Assistance, comfort, efficiency and quality control are **out**, unless failure endangers health and safety — [text](../extracts/adopted/REG-2026-1744_high-risk-classification-art6.md#point-5b--article-6-safety-components) |
+| [**Prohibitions** (Art 5)](provisions/prohibitions-art5-nudifiers-csam.md) | No rule on nudifiers or CSAM | **Banned** from 2 December 2026, for providers and deployers — [text](../extracts/adopted/REG-2026-1744_prohibitions-art5.md#point-5a--article-5-prohibitions) |
+| [**AI literacy** (Art 4)](provisions/ai-literacy-art4.md) | "ensure, to their best extent, a sufficient level of AI literacy" | "**take measures to support the development** of AI literacy"; no guaranteed level per person — [text](../extracts/adopted/REG-2026-1744_ai-literacy-art4.md#point-4--article-4-ai-literacy) |
+| [**Bias data** (Art 10(5) → Art 4a)](provisions/bias-data-art4a.md) | High-risk providers, strictly necessary | Also **other systems and models, and deployers of high-risk systems**; still strictly necessary — [text](../extracts/adopted/REG-2026-1744_bias-data-art4a.md#point-5--article-4a-bias-data) |
+| [**Registration** (Art 49(2), Annex VIII)](provisions/registration-art49.md) | Register systems the provider considers not high-risk | Duty **unchanged**; two data fields fewer — [text](../extracts/adopted/REG-2026-1744_registration-art49-annexviii.md#point-32--annex-viii-section-b-deleted) |
+| [**Marking AI output** (Art 50(2))](provisions/transparency-art50-watermarking.md) | From 2 August 2026, all systems | Systems on the market before that date: **2 December 2026** — [text](../extracts/adopted/REG-2026-1744_application-dates.md#point-30--article-111-transition) |
+| [**Sandboxes** (Art 57)](provisions/sandboxes-testing-art57.md) | National sandbox by 2 August 2026 | By **2 August 2027**; the AI Office **may** set up one at EU level — [text](../extracts/adopted/REG-2026-1744_sandboxes-testing-art57.md#point-17--article-57-sandboxes) |
+| [**Real-world testing** (Arts 60, 60a)](provisions/sandboxes-testing-art57.md) | Annex III systems | Also **Annex I** products — [text](../extracts/adopted/REG-2026-1744_sandboxes-testing-art57.md#point-19--article-60-real-world-testing) |
+| [**Small companies** (Arts 11, 17, 63, 99)](provisions/smc-simplifications.md) | Reliefs for SMEs; simplified quality management for microenterprises | Reliefs also for **small mid-caps**; simplified quality management for **all SMEs** — [text](../extracts/adopted/REG-2026-1744_smc-simplifications.md#point-21--article-63-1-sme-qms) |
+| [**Machinery** (Annex I)](provisions/sectoral-annexi-interaction.md) | Section A: AI Act applies in full | **Section B**: only a few articles apply directly — [text](../extracts/adopted/REG-2026-1744_sectoral-annexi-interaction.md#point-31a--annex-i-machinery-section-b) |
+| [**Other product law** (Art 2(13))](provisions/sectoral-annexi-interaction.md) | AI Act and product law both apply in full | Delegated acts limit overlapping requirements, due **2 August 2027** — [text](../extracts/adopted/REG-2026-1744_sectoral-annexi-interaction.md#point-2c--article-2-13-equivalence-limitation) |
+| [**AI Office** (Art 75)](provisions/governance-aioffice-art75.md) | Powers over AI systems on a provider's own model, beside national authorities | **Exclusive** for those systems and for AI in very large platforms and search engines — [text](../extracts/adopted/REG-2026-1744_governance-aioffice-art75.md#point-25--article-75-ai-office-powers) |
+| [**AI Office enforcement** (Arts 75a–75d)](provisions/governance-aioffice-art75.md) | Powers of a market surveillance authority | Own rules on inspections, commitments, **fines** and periodic penalties — [text](../extracts/adopted/REG-2026-1744_governance-aioffice-art75.md#point-25a--articles-75a-75e-enforcement-toolbox) |
+| [**Post-market monitoring** (Art 72(3))](provisions/high-risk-classification-and-dates.md) | Binding template by implementing act, by 2 February 2026 | **Guidance** with a template, by 2 September 2027 — [text](../extracts/adopted/REG-2026-1744_final-provisions.md#point-24--article-72-3-post-market-monitoring) |
 
 ## Aviation Regulation (EU) 2018/1139
 
-| Provision | Current law → Commission proposal | Agreed text (PE789.081) |
+| Provision | Current law | Adopted act |
 |---|---|---|
-| [**Art 2 omnibus — EASA framework**](provisions/aviation-reg-2018-1139.md) | *Reg 2018/1139:* no AI Act integration. **Commission:** technical integration of high-risk requirements. [Commission extract](../extracts/commission/COM-2025-836_aviation-reg-2018-1139.md) | Technical adjustments retained; low-controversy. [Agreed extract](../extracts/agreed/PE-789081_aviation-reg-2018-1139.md) |
+| [**Implementing and delegated acts**](provisions/aviation-reg-2018-1139.md) | AI Act requirements count in acts under six articles, through Article 108 of the AI Act | Same rule for **seven more articles** (27, 31, 32, 36, 39, 50, 53) — [text](../extracts/adopted/REG-2026-1744_aviation-reg-2018-1139.md#art2-point-1--article-27) |
+
+## Machinery Regulation (EU) 2023/1230
+
+| Provision | Current law | Adopted act |
+|---|---|---|
+| [**AI requirements for machinery** (Arts 8, 20, 47)](provisions/sectoral-annexi-interaction.md) | AI Act requirements apply directly | Commission adds them to **Annex III of the Machinery Regulation** by delegated act, to apply by 2 August 2028 — [text](../extracts/adopted/REG-2026-1744_sectoral-annexi-interaction.md#article-2a--machinery-regulation) |
+
+<a id="route"></a>
+## How the text got here
+
+Features of the act are often attributed to the wrong institution. Three points to keep apart:
+
+- **Added by Council and Parliament:** the Article 5 ban, the fixed dates, the narrower definition of safety component and
+  the move of machinery. None of these is in the Commission proposal. They also wrote the AI Office's enforcement rules into
+  the act; the Commission wanted an implementing act for that.
+- **Proposed by the Commission, not adopted:** scrapping registration, "necessary" instead of "strictly necessary" for bias data,
+  turning the duty on AI literacy into encouragement by governments, and linking the high-risk dates to the availability of standards.
+- **Proposed by the Commission, adopted in substance:** later dates, a transition for Article 50(2), reliefs for small mid-caps,
+  a larger role for the AI Office, an
+  AI Office sandbox.
+
+| Provision | Commission proposal, 19 November 2025 | Agreed text, 7 May 2026 |
+|---|---|---|
+| High-risk dates | Conditional on standards, with end dates — [text](../extracts/commission/COM-2025-836_application-dates.md) | [Fixed](../extracts/agreed/PE-789081_application-dates.md) |
+| Prohibitions | Nothing | [New ban](../extracts/agreed/PE-789081_prohibitions-art5.md) |
+| AI literacy | Governments "shall encourage" — [text](../extracts/commission/COM-2025-836_ai-literacy-art4.md) | [Duty stays with companies, softer](../extracts/agreed/PE-789081_ai-literacy-art4.md) |
+| Bias data | "Necessary" — [text](../extracts/commission/COM-2025-836_bias-data-art4a.md) | [Strictly necessary](../extracts/agreed/PE-789081_bias-data-art4a.md) |
+| Registration | Scrapped — [text](../extracts/commission/COM-2025-836_registration-art49-annexviii.md) | [Kept](../extracts/agreed/PE-789081_registration-art49-annexviii.md) |
+| Marking AI output | Transition to 2 February 2027 — [text](../extracts/commission/COM-2025-836_transparency-art50.md) | [2 December 2026](../extracts/agreed/PE-789081_transparency-art50.md) |
+| Sandboxes | [EU sandbox, wider testing](../extracts/commission/COM-2025-836_sandboxes-testing-art57.md) | [The same, plus a new national deadline](../extracts/agreed/PE-789081_sandboxes-testing-art57.md) |
+| AI Office | Exclusive for two groups; powers by implementing act — [text](../extracts/commission/COM-2025-836_governance-aioffice-art75.md) | [Exclusive, with exceptions; powers in the act](../extracts/agreed/PE-789081_governance-aioffice-art75.md) |
+| Small mid-caps | [Extended](../extracts/commission/COM-2025-836_smc-simplifications.md) | [Extended](../extracts/agreed/PE-789081_smc-simplifications.md) |
+| Product law | [Technical adjustments](../extracts/commission/COM-2025-836_sectoral-annexi-interaction.md) | [Machinery moved; Article 2(13)](../extracts/agreed/PE-789081_sectoral-annexi-interaction.md) |
+| Aviation | [Technical adjustments](../extracts/commission/COM-2025-836_aviation-reg-2018-1139.md) | [Kept](../extracts/agreed/PE-789081_aviation-reg-2018-1139.md) |
+
+The agreed and the adopted text differ in wording and numbering, not in outcome, with a few exceptions. Each adopted
+extract says so per point; the [overview](../extracts/adopted/CLAUDE.md) lists them.
