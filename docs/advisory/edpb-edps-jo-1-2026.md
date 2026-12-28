@@ -19,7 +19,7 @@ Council mandate and the EP position, and carried into the provisional agreement.
    → [`../provisions/registration-art49.md`](../provisions/registration-art49.md)
 3. **Timeline:** *"They advocate for maintaining the current timeline, and if this proves
    unfeasible, for minimising any delay in the extent possible."* — the one ask that did **not**
-   prevail: the agreement fixes Annex III at 2 Dec 2027 and Annex I at 2 Aug 2028.
+   prevail: the act fixes Annex III at 2 Dec 2027 and Annex I at 2 Aug 2028.
    → [`../provisions/high-risk-classification-and-dates.md`](../provisions/high-risk-classification-and-dates.md)
 
 Overall posture: support for genuine simplification, warning against weakening fundamental-rights

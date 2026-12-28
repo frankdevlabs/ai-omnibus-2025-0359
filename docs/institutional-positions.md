@@ -1,46 +1,46 @@
-# Institutional positions — Commission vs Council vs Parliament vs agreement
+# Institutional positions
 
-> Co-legislator comparison. Per-provision detail in [`data/positions.csv`](../data/positions.csv)
-> and [`provisions/`](provisions/); the one-screen current state is `STATUS.md`.
+Who implements the act now. How Commission, Council and Parliament stood during the negotiations is under [History](#history). The current
+state per institution is in [`STATUS.md`](../STATUS.md).
 
-| Institution | Stage | Headline position |
+## Who does what now
+
+| Actor | Task | Line so far |
 |---|---|---|
-| **Commission** | proposer | Simplify + delay conditionally; ease registration, bias-data and literacy duties ([digest](commission-proposal.md)) |
-| **Council** | co-legislator — mandate ST 7322/26 (13 Mar 2026) | Fixed dates instead of conditional delay; added the nudifier/CSAM ban; restored registration + "strict necessity" |
-| **Parliament** | co-legislator — position T10-0098/2026 (26 Mar 2026, 569/45/23); **agreed text adopted in plenary 16 Jun 2026 as T10-0198/2026, 423/57/174** (roll-call) | Same restorations; nudifier/CSAM ban "a key part of the Parliament's mandate"; restored (softened) Art 4 duty; shorter watermarking transition |
-| **Agreement** | **adopted & published — Regulation (EU) 2026/1744** (OJ L 24.7.2026; in force 27 Jul 2026), consolidating PE789.081 (7 May 2026) | Council-style fixed dates + EP-style protections — see [`what-changed.md`](what-changed.md) |
-
-## How the positions converged, per theme
-
-- **High-risk dates:** Commission conditional mechanism → Council fixed dates (Annex III 2 Dec 2027,
-  Annex I 2 Aug 2028) → agreement keeps the fixed dates.
-  [`provisions/high-risk-classification-and-dates.md`](provisions/high-risk-classification-and-dates.md)
-- **Art 5 nudifier/CSAM ban:** absent from the proposal → introduced by the Council mandate and the
-  EP position (post-Grok) → agreed, applying 2 Dec 2026.
-  [`provisions/prohibitions-art5-nudifiers-csam.md`](provisions/prohibitions-art5-nudifiers-csam.md)
-- **Registration:** Commission scrapped it → Council and EP both restored it (EDPB/EDPS line), with
-  simplified Annex VIII Section B requirements → agreed.
-  [`provisions/registration-art49.md`](provisions/registration-art49.md)
-- **Bias data:** Commission "necessary" for all systems/deployers → Council and EP restored "strictly
-  necessary", non-high-risk only by exception, no detection duty → agreed.
-  [`provisions/bias-data-art4a.md`](provisions/bias-data-art4a.md)
-- **Art 4 literacy:** Commission + Council → Member-State-led encouragement; EP → restored duty at a
-  lowered standard. Agreement: providers/deployers "take measures to support the development" of AI
-  literacy (verified). [`provisions/ai-literacy-art4.md`](provisions/ai-literacy-art4.md)
-- **Watermarking:** Commission 6-month grace → EP ~3 months → agreed 4 months (to 2 Dec 2026).
-  [`provisions/transparency-art50-watermarking.md`](provisions/transparency-art50-watermarking.md)
-- **Annex I sectoral interaction:** the trilogue-breaker (28 Apr). EP wanted Annex I Section A
-  deleted; landed on the machinery equivalence clause + Commission empowerments.
-  [`provisions/sectoral-annexi-interaction.md`](provisions/sectoral-annexi-interaction.md)
-- **Governance:** agreement strengthens the AI Office (partly exclusive competence over GPAI-built
-  systems by the same provider and AI in VLOPs/VLOSEs, new enforcement tools).
-  [`provisions/governance-aioffice-art75.md`](provisions/governance-aioffice-art75.md)
+| **Commission** | Guidelines, implementing acts, delegated acts | Dates are fixed; companies use the time for standards and guidance — [pipeline](pipeline.md) |
+| **AI Office** | Exclusive supervisor for two groups of systems; drafts the guidance | The nudifier ban covers systems, not upstream models — [supervision](provisions/governance-aioffice-art75.md) |
+| **AI Board** | Member States' coordination; opinions and recommendations | Positive on the transparency code of practice (9 July 2026) |
+| **National authorities** | Supervise everything else | Netherlands: none designated — [page](netherlands.md) |
+| **CEN-CENELEC JTC 21** | Harmonised standards | One cited, eleven in development — [standards](pipeline.md#standards) |
+| **EDPB** | Joint guidelines with the Commission on the AI Act and the GDPR | Not published |
 
 ## Advisory bodies
 
-- **EDPB–EDPS Joint Opinion 1/2026** (20 Jan 2026) — the most consequential outside input; its three
-  asks (strict necessity, keep registration, minimise delay) shaped the Council mandate and EP
-  position. [Digest](advisory/edpb-edps-jo-1-2026.md).
-- **EESC** CES3929/2025 (18 Mar 2026) — [digest](advisory/eesc-ces-3929-2025.md).
-- **ECB** CON/2026/10 (13 Mar 2026) — [digest](advisory/ecb-con-2026-10.md).
-- **CofR** CDR4240/2025 (7 May 2026) — own-initiative opinion, adopted after the political agreement; [digest](advisory/cofr-cdr-4240-2025.md).
+| Body | Opinion | Result in the act |
+|---|---|---|
+| **EDPB–EDPS** | [Joint Opinion 1/2026](advisory/edpb-edps-jo-1-2026.md), 20 January 2026 | Strict necessity and registration kept; the delay was not avoided |
+| **ECB** | [CON/2026/10](advisory/ecb-con-2026-10.md), 13 March 2026 | National financial supervisors keep their role |
+| **EESC** | [CES3929/2025](advisory/eesc-ces-3929-2025.md), 18 March 2026 | Wanted dates tied to standards; the act has fixed dates |
+| **CofR** | [CDR4240/2025](advisory/cofr-cdr-4240-2025.md), 7 May 2026 | Asked for fixed dates; the act has them |
+
+## History
+
+How the institutions stood in the negotiations. The same data per provision is in [`data/positions.csv`](../data/positions.csv).
+
+| Institution | Position | Main points |
+|---|---|---|
+| **Commission** | COM(2025) 836, 19 November 2025 — [digest](commission-proposal.md) | Conditional delay; easier registration, bias data and literacy |
+| **Council** | Mandate ST 7322/26, 13 March 2026 | Fixed dates; nudifier ban; registration and strict necessity restored |
+| **Parliament** | T10-0098/2026, 26 March 2026 (569 for, 45 against, 23 abstentions) | Same restorations; nudifier ban "a key part of the Parliament's mandate"; literacy duty kept; shorter transition for marking |
+| **Agreement** | 7 May 2026; Parliament T10-0198/2026, 16 June 2026 (423 for, 57 against, 174 abstentions); Council 29 June 2026 | [Published](http://data.europa.eu/eli/reg/2026/1744/oj) on 24 July 2026 |
+
+| Theme | Commission | Council | Parliament | Result |
+|---|---|---|---|---|
+| [High-risk dates](provisions/high-risk-classification-and-dates.md) | Conditional | Fixed | Fixed | Fixed |
+| [Nudifier ban](provisions/prohibitions-art5-nudifiers-csam.md) | — | Added | Added | Applies from 2 December 2026 |
+| [Registration](provisions/registration-art49.md) | Scrap | Keep | Keep | Kept, shorter form |
+| [Bias data](provisions/bias-data-art4a.md) | "Necessary" | "Strictly necessary" | "Strictly necessary" | "Strictly necessary" |
+| [AI literacy](provisions/ai-literacy-art4.md) | Governments encourage | As the Commission | Duty on companies | Softer duty on companies |
+| [Marking AI output](provisions/transparency-art50-watermarking.md) | To 2 February 2027 | — | To 2 November 2026 | To 2 December 2026 |
+| [Product law](provisions/sectoral-annexi-interaction.md) | Technical | Keep the structure | Delete Section A | Machinery moves; delegated acts for the rest |
+| [AI Office](provisions/governance-aioffice-art75.md) | Exclusive, details later | — | — | Exclusive with exceptions, details in the act |

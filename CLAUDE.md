@@ -9,8 +9,12 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 ## What this repo is
 
 A personal, open **legislative tracker** — not a software project. It follows one EU file:
-**2025/0359 (COD)**, the Commission's *Digital Omnibus on AI (AI Omnibus)* proposal **COM(2025) 836 final** (2025-11-19)
-on the strand: Targeted amendments to the AI Act 2024/1689: postponed high-risk application dates (Annex III -> 2 Dec 2027, Annex I -> 2 Aug 2028), new Art 5 nudifier/CSAM prohibition, Art 50(2) watermarking transition, registration & bias-data rules, SMC simplifications, Annex I sectoral interaction, AI Office powers; plus technical amendments to aviation Regulation 2018/1139. (These facts come from [`tracker.yaml`](tracker.yaml).)
+**2025/0359 (COD)**, the *Digital Omnibus on AI (AI Omnibus)*, adopted as **Regulation (EU) 2026/1744** (OJ 24 July 2026, in force
+27 July 2026; proposal COM(2025) 836 final) and its implementation. Subject: targeted amendments to the AI Act 2024/1689: postponed high-risk application dates (Annex III -> 2 Dec 2027, Annex I -> 2 Aug 2028), new Art 5 nudifier/CSAM prohibition, Art 50(2) watermarking transition, registration & bias-data rules, SMC simplifications, Annex I sectoral interaction, AI Office powers; plus amendments to the aviation Regulation 2018/1139 and the Machinery Regulation 2023/1230. (These facts come from [`tracker.yaml`](tracker.yaml).)
+
+**Profile:** post-adoption. The status pages describe who applies the law, not who negotiates it. Implementation is in
+[`docs/pipeline.md`](docs/pipeline.md) (guidelines, implementing acts, standards) and [`docs/netherlands.md`](docs/netherlands.md);
+the writing rules are in [`docs/reporting-standard.md`](docs/reporting-standard.md).
 
 **Scope guard:** this repo tracks `2025/0359 (COD)` **only**. It is *not* `2025/0360 (COD)`
 (Digital Omnibus (data/cyber) — COM(2025) 837, the GDPR/ePrivacy/NIS2 half of the same 19 Nov 2025 package; tracked in the sibling repo digital-omnibus-2025-0360 and on a slower, separate trajectory) — a separate file. Keep them apart. The authoritative scope is
@@ -28,6 +32,8 @@ The repo deliberately separates three layers so links stay stable as the file ev
 | **Operative-text extracts** | `extracts/` | Diffable plain-text transcriptions of the operative articles, one set per version | versioned |
 | **Analysis** | `docs/` | Human-readable analysis linking *down* into the two layers above | living |
 
+`extracts/adopted/` holds the **text in force** (`REG-2026-1744`, from the Official Journal): quote from here. Its
+[`CLAUDE.md`](extracts/adopted/CLAUDE.md) lists the differences from the agreed text.
 `extracts/commission/` is the **base text** (the Commission proposal COM(2025) 836 — the diff baseline).
 `extracts/agreed/` holds the **provisional agreement** set (`PE-789081`, the 13 May 2026 text resulting
 from interinstitutional negotiations), structured identically so `git diff` between versions is
@@ -39,7 +45,7 @@ set — the file went straight to trilogue). The slices in each set are listed i
 **one file per committee document** (`<CMTE>-PA-<number>_draft-opinion.md`, …). These are *not*
 consolidated like the Council texts — they are discrete numbered amendments in two-column tables,
 transcribed as tabled (see `extracts/parliament/_TRANSCRIPTION_GUIDE.md`). This layer is **optional** —
-relevant only while the file has a live EP stage (it is, now: joint IMCO/LIBE lead, JURI opinion).
+the EP stage is closed (joint IMCO/LIBE lead, JURI opinion), so no new files are expected here.
 
 ## Single sources of truth (don't hand-edit downstream copies)
 
