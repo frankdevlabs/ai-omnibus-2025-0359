@@ -10,7 +10,8 @@
   - guidelines on the overlap with product law, by 1 August 2027;
   - delegated acts that limit double requirements (Article 2(13)), by 2 August 2027;
   - delegated acts with AI requirements for machinery, to apply by 2 August 2028.
-- **Next change:** the proposed European Product Act would amend the AI Act again — [pipeline](../pipeline.md#next-amendment).
+- **Next change:** a pending proposal moves **medical devices** to Section B too; Parliament voted for it on 16 December 2026. The proposed
+  European Product Act also amends the AI Act — [pipeline](../pipeline.md#next-amendment).
 
 ## Current law
 

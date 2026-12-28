@@ -705,6 +705,42 @@ documents:
       amends the Machinery Regulation. Text via Cellar:
       http://publications.europa.eu/resource/cellar/3dd1f232-f486-11f1-a9c0-01aa75ed71a1.0001.03/DOC_1
 
+  - id: COM-2025-1023
+    title: "Proposal on simplifying the rules on medical devices and in vitro diagnostics, 2025/0404(COD)"
+    body: Commission
+    date: 2025-12-16
+    limite: false
+    url: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52025PC1023
+    access: link-only
+    notes: >-
+      Article 4 deletes points 11 and 12 in Section A of Annex I to the AI Act and adds
+      Regulations (EU) 2017/745 and 2017/746 to Section B (points 21 and 22). Outside the
+      scope of this tracker except for Article 4.
+
+  - id: T10-0433-2026
+    title: "Parliament negotiating position on the medical-devices proposal, 2025/0404(COD)"
+    body: Parliament
+    date: 2026-12-16
+    limite: false
+    url: https://www.europarl.europa.eu/doceo/document/TA-10-2026-0433_EN.html
+    access: link-only
+    notes: >-
+      Keeps Article 4 on Annex I to the AI Act; Article 4 applies from entry into force
+      (Article 5(3)(a)). Recital 23 asks the Commission to integrate Chapter III, Section 2,
+      and where relevant Section 3. Referred back for negotiations. Committee report
+      A10-0326/2026 (SANT).
+
+  - id: COM-2026-234
+    title: "Commission report on the need to review Article 5 and Annex III of the AI Act (Article 112(1))"
+    body: Commission
+    date: 2026-05-20
+    limite: false
+    url: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52026DC0234
+    access: link-only
+    notes: >-
+      First yearly review. Finds that nudifier and CSAM systems are not covered by
+      Article 5(1)(a) or (b).
+
   - id: AIO-DRAFT-ART73
     title: "Draft guidance and reporting template on serious AI incidents (Article 73)"
     body: Commission

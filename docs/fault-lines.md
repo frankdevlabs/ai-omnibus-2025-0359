@@ -34,7 +34,8 @@ Detail per provision: [`provisions/`](provisions/). Who said what: [`stakeholder
 
 - **Contested:** which law leads when a product contains AI. Only machinery moved to its own law; toys, lifts and medical devices stayed.
 - **Who:** BEUC and CDT opposed moving products out of the AI Act. Parliament had wanted to move all of them.
-- **Why it matters:** the European Product Act, proposed on 10 December 2026, amends the same rules again.
+- **Why it matters:** the question is open again. Parliament voted on 16 December 2026 to move medical devices to their own law as well, and
+  the European Product Act, proposed on 10 December 2026, amends the same rules.
 
 → [product law](provisions/sectoral-annexi-interaction.md) · [next amendment](pipeline.md#next-amendment)
 

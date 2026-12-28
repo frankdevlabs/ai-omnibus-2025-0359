@@ -65,5 +65,6 @@ supplements the 2025 guidelines on prohibited practices. It is not the Commissio
 - **27 April 2026:** Parliament calls it "a key part of the Parliament's mandate" (co-rapporteur McNamara).
 - **7 May 2026:** agreed — [text](../../extracts/agreed/PE-789081_prohibitions-art5.md). Co-rapporteur Kokalari: "we do not have a list of
   nudifier apps, but we all know what Grok and X did a few months ago, and we want to send the message that all of this is banned in Europe."
+- **20 May 2026:** the first yearly review of Article 5, [COM(2026) 234](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52026DC0234), finds that the existing bans do not cover these systems.
 - **2 December 2026:** the ban applies and the draft guidelines are published
   ([press release](https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply)).

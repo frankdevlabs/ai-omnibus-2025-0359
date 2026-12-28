@@ -108,11 +108,22 @@ is 18229-8. The column "AI Act" is our reading of the titles, except for EN 1828
 <a id="next-amendment"></a>
 ## The next amendment
 
-On 10 December 2026 the Commission proposed the European Product Act,
-[COM(2026) 1184, 2026/0390(COD)](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0390(COD)).
-Article 147 would amend the AI Act again: definitions, duties of economic operators, notified bodies, conformity assessment
-and market surveillance. It does not touch Articles 4, 4a, 5, 6, 50, 57 to 60a, 75 to 75d or 113. The file is in the
-preparatory phase in Parliament. It is outside the scope of this tracker, except for Article 147.
+Two proposals would amend the AI Act again. Neither is law, and both are outside the scope of this tracker except for that part.
+
+| Proposal | What it changes in the AI Act | Stage |
+|---|---|---|
+| **Medical devices**, [COM(2025) 1023, 2025/0404(COD)](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0404(COD)) | Article 4 moves medical devices and in vitro diagnostics from Section A to Section B of Annex I, as the omnibus did for machinery | **Parliament has its negotiating position** since [16 December 2026](https://www.europarl.europa.eu/doceo/document/TA-10-2026-0433_EN.html) and keeps the move; no Council position on Oeil |
+| **European Product Act**, [COM(2026) 1184, 2026/0390(COD)](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0390(COD)) | Article 147 changes many articles, see below | Proposed on 10 December 2026; preparatory phase in Parliament |
+
+**Medical devices.** The AI requirements would come through the device regulations. Under the Parliament text the move applies from the day
+the new regulation enters into force.
+
+**European Product Act.** Article 147 changes definitions, duties of economic operators, notified bodies, conformity assessment
+and market surveillance. It does not touch Articles 4, 4a, 5, 6, 50, 57 to 60a, 75 to 75d or 113.
+
+**Yearly review.** Article 112(1) makes the Commission review the bans in Article 5 and the high-risk list in Annex III every year. The
+first report, [COM(2026) 234](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52026DC0234) of 20 May 2026,
+proposes no amendment. No second report was found on 28 December 2026.
 
 ## History
 

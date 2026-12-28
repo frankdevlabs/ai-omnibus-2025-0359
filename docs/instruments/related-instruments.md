@@ -32,5 +32,9 @@ The structure of the AI Act did not change: risk levels, rules for general-purpo
 
 ## Proposed next amendment
 
-The **European Product Act**, COM(2026) 1184, would amend the AI Act and the Machinery Regulation again —
-[pipeline](../pipeline.md#next-amendment).
+- **Medical devices**, COM(2025) 1023, 2025/0404 (COD): would move medical devices to Section B of Annex I. Parliament has its
+  negotiating position since 16 December 2026.
+- **European Product Act**, COM(2026) 1184, 2026/0390 (COD): would amend the AI Act and the Machinery Regulation. Proposed on
+  10 December 2026.
+
+Details: [pipeline](../pipeline.md#next-amendment).

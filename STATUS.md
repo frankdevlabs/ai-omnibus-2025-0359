@@ -71,6 +71,7 @@ the high-risk rules follow on **2 December 2027** and **2 August 2028**. Most gu
 - [ ] **2 December 2027** — high-risk rules apply to Annex III systems.
 - [ ] **28 January 2028** — notified bodies under Annex I, Section A, must have applied for designation (Article 43(3)).
 - [ ] **2 August 2028** — high-risk rules apply to Annex I systems.
+- [ ] **Medical devices** (2025/0404) — Council position and negotiations; would move medical devices to Section B of Annex I — [pipeline](docs/pipeline.md#next-amendment).
 - [ ] **European Product Act** — Parliament appoints its rapporteur; Article 147 would amend the AI Act — [pipeline](docs/pipeline.md#next-amendment).
 
 Resolved milestones are in [`TIMELINE.md`](TIMELINE.md) and [`docs/triage/`](docs/triage/).
