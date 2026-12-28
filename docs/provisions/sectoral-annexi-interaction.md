@@ -1,30 +1,58 @@
-# Interaction with sectoral product legislation (Annex I)
+# Product law and machinery (Annex I, Articles 2(2), 2(13) and 43)
 
-**The trilogue-breaker** — the 28 Apr 2026 political trilogue collapsed after ~12 hours over
-conformity assessment for AI embedded in Annex I products. Operative text:
-[Commission](../../extracts/commission/COM-2025-836_sectoral-annexi-interaction.md) ·
-[agreed](../../extracts/agreed/PE-789081_sectoral-annexi-interaction.md)
+**Tracked because:** a product with AI can fall under the AI Act and its own product law, and the omnibus changes which one leads.
 
-The agreed solution:
+## Where it stands
 
-- **Machinery products** (Machinery Regulation): the **double conformity assessment is removed** —
-  these products fall under sectoral safety rules instead of both AI Act + sectoral rules, under an
-  **equivalence clause** (equivalent level of health/safety protection). The Commission may add
-  health/safety requirements for high-risk-classified AI via **delegated acts** under the Machinery
-  Regulation.
-- **Other sectors** (medical devices, toys, lifts, radio equipment, watercraft): the Commission may
-  limit the application of AI Act requirements via **implementing acts** where sectoral law contains
-  comparable AI-specific requirements.
-- New Commission duty to provide **operator guidance**.
-- The **"safety component" definition is narrowed**: AI that merely supports users or optimises
-  performance is outside high-risk unless its failure endangers health/safety (see
-  [high-risk classification](high-risk-classification-and-dates.md)).
+- **Machinery moved out.** It is in Annex I, Section B since **27 July 2026**. Its AI rules will come through the Machinery Regulation
+  2023/1230.
+- **Commission:** three instruments are due and **none has a draft** — [pipeline](../pipeline.md#planned):
+  - guidelines on the overlap with product law, by 1 August 2027;
+  - delegated acts that limit double requirements (Article 2(13)), by 2 August 2027;
+  - delegated acts with AI requirements for machinery, to apply by 2 August 2028.
+- **Next change:** the proposed European Product Act would amend the AI Act again — [pipeline](../pipeline.md#next-amendment).
 
-**What did not happen:** the EP wanted to go further — deleting Annex I Section A — but BEUC, CDT
-and allies warned that would place consumer products (toys, medical devices) outside the AI Act
-entirely ([stakeholders](../stakeholders.md)); the push did not fully succeed.
+## Current law
 
-**Watch:** the equivalence clause's final wording is one of the flagged legal-linguistic revision
-points (`STATUS.md`). The delegated/implementing-act empowerments create a post-adoption
-comitology track worth tracking. Aviation runs on its own track:
-[aviation-reg-2018-1139](aviation-reg-2018-1139.md).
+- **Section A of Annex I** (machinery, toys, lifts, medical devices and others): the AI Act applies in full beside the product law.
+- **Section B** (cars, aviation, rail and others): only Article 6(1), Articles 102 to 109 and Article 112 applied.
+
+## Adopted text
+
+**Machinery** goes from Section A to Section B. The Commission adds the AI requirements to Annex III of the Machinery Regulation:
+
+> "Those requirements shall ensure that the relevant requirements set out in Chapter III, Section 2, and Articles 17, 19, 72 and 73 of Regulation (EU) 2024/1689 are reflected."
+
+**The rest of Section A** stays under the AI Act. Requirements may be limited where product law protects equally well:
+
+> "For high-risk AI systems referred to in Article 6(1), the application of specific requirements or obligations laid down in Articles 9 to 15 and 17 to 25 may be limited, …"
+
+- **Condition:** the overall level of protection may not go down.
+- **Section B:** real-world testing under Article 60a now applies too.
+- **Conformity assessment** (Article 43(3)): notified bodies under Section A must apply for designation by 28 January 2028. An AI safety
+  component alone does not force a product into third-party assessment.
+- **Less paperwork:** one application for notified bodies, and a link with the Cyber Resilience Act (Article 42(3)).
+
+Text: [Article 2(2)](../../extracts/adopted/REG-2026-1744_sectoral-annexi-interaction.md#point-2--article-2-2-scope-section-b) ·
+[Article 2(13)](../../extracts/adopted/REG-2026-1744_sectoral-annexi-interaction.md#point-2c--article-2-13-equivalence-limitation) ·
+[Article 43](../../extracts/adopted/REG-2026-1744_sectoral-annexi-interaction.md#point-13--article-43-3-conformity-assessment) ·
+[Annex I](../../extracts/adopted/REG-2026-1744_sectoral-annexi-interaction.md#point-31a--annex-i-machinery-section-b) ·
+[machinery](../../extracts/adopted/REG-2026-1744_sectoral-annexi-interaction.md#article-2a--machinery-regulation).
+
+## Status
+
+**In force; every follow-up act still has to be written.** See the [pipeline](../pipeline.md).
+
+## Open questions
+
+- What applies to AI in machinery if the delegated acts are late? The act sets a date for them, not a fallback.
+- Which sectors will Article 2(13) reach?
+
+## History
+
+- **19 November 2025:** the Commission proposes technical adjustments only —
+  [text](../../extracts/commission/COM-2025-836_sectoral-annexi-interaction.md).
+- **28 April 2026:** the second trilogue ends without agreement, on conformity assessment for Annex I products. Parliament wanted all of
+  Section A to follow product law; BEUC and CDT warned against it — [fault lines](../fault-lines.md).
+- **7 May 2026:** the compromise moves machinery only and adds Article 2(13) —
+  [text](../../extracts/agreed/PE-789081_sectoral-annexi-interaction.md).
