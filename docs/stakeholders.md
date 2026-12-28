@@ -58,6 +58,16 @@ EDPB/EDPS asks; the delay itself and the machinery carve-out went through over t
     **no claim** about the omnibus's [Art 50(2) watermarking-transition](provisions/transparency-art50-watermarking.md)
     amendment this repo tracks; relevant here only as context on how that regime is received.
     [techpolicy.press](https://techpolicy.press/eu-ai-act-transparency-rules-are-now-in-effect-was-it-a-missed-opportunity)
+  - *"Under the EU AI Act, AI Companies Still Decide What 'Fair' Means"* (Beatrice Napolitano,
+    8 Dec 2026) — argues that "fairness" under the AI Act is being defined in practice by an
+    industry-drafted technical standard, the draft **prEN 18283** on bias testing (opened for
+    public comment Oct 2026), operating under **Article 10**; recommends public disclosure of
+    fairness choices, independent audits for sensitive systems, and a broader Art 27
+    fundamental-rights impact assessment. **Scope note:** AI-Act-level standardisation/fairness
+    analysis — it cites this file's high-risk delay ("the Digital Omnibus has pushed most
+    high-risk obligations back to December 2027", i.e. the [Annex III → 2 Dec 2027](what-changed.md)
+    postponement) **only as background** and makes **no claim** about any operative provision the
+    omnibus amends. [techpolicy.press](https://techpolicy.press/under-the-eu-ai-act-ai-companies-still-decide-what-fair-means)
 - **Covington — Global Policy Watch (T2-05)** — ["EU AI Act Update: the European Commission publishes
   draft guidelines on HRAIs"](https://www.globalpolicywatch.com/2026/06/eu-ai-act-update-the-european-commission-publishes-draft-guidelines-on-hrais/)
   (11 Jun 2026): analyses the Commission's **19 May 2026 draft, non-binding guidelines** on classifying

@@ -125,6 +125,10 @@ watchlist:
       label: "EP Legislative Train — Digital Omnibus on AI"
       url: "https://www.europarl.europa.eu/legislative-train/package-digital-package/file-digital-omnibus-on-ai"
       affects: [STATUS.md, TIMELINE.md, docs/institutional-positions.md]
+      notes: >-
+        europarl.europa.eu bot-blocks non-browser clients (HTTP 202/AWS-WAF) — a 202 here is by-design,
+        not a health failure. File status is tracked via T1-01 (OEIL) / T1-02 (Cellar). The file is
+        adopted (Regulation (EU) 2026/1744, in force 27 Jul 2026); the train page no longer advances.
     T1-06:
       tier: T1
       kind: institutional
