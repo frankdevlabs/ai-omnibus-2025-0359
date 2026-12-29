@@ -35,6 +35,8 @@ The repo deliberately separates three layers so links stay stable as the file ev
 
 `extracts/adopted/` holds the **text in force** (`REG-2026-1744`, from the Official Journal): quote from here. Its
 [`CLAUDE.md`](extracts/adopted/CLAUDE.md) lists the differences from the agreed text.
+`extracts/implementation/` holds the **implementing measures**: drafts of guidelines, implementing acts and templates, with the final
+text beside the draft once there is one. Rules: [`_TRANSCRIPTION_GUIDE.md`](extracts/implementation/_TRANSCRIPTION_GUIDE.md).
 `extracts/commission/` is the **base text** (the Commission proposal COM(2025) 836 — the diff baseline).
 `extracts/agreed/` holds the **provisional agreement** set (`PE-789081`, the 13 May 2026 text resulting
 from interinstitutional negotiations), structured identically so `git diff` between versions is
@@ -62,7 +64,14 @@ the EP stage is closed (joint IMCO/LIBE lead, JURI opinion), so no new files are
   extracts) are the authority on what moved vs earlier reporting — consult them before asserting a feature
   of the proposal (features are routinely deleted/moved between compromise versions).
 
-## Adding a Council compromise text (the core workflow)
+## Adding a draft or final implementing measure (the live workflow)
+
+When the Commission consults on guidelines, an implementing or delegated act or a template, or adopts one, follow
+[`extracts/implementation/_TRANSCRIPTION_GUIDE.md`](extracts/implementation/_TRANSCRIPTION_GUIDE.md): register the PDF, make the text
+version with `commission_draft.py`, check it against the PDF, and link it from [`docs/pipeline.md`](docs/pipeline.md) and the provision
+page. For a final text, compare it with the draft and fill the table "consulted draft → final text".
+
+## Adding a Council compromise text (closed for this file)
 
 When asked to transcribe / add a new ST compromise version, **use the `transcribe-council-extract` skill**.
 The canonical faithfulness rules live in `extracts/council/_TRANSCRIPTION_GUIDE.md` — read it first;

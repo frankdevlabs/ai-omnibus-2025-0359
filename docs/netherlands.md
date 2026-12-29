@@ -64,7 +64,7 @@ The bodies that protect fundamental rights (Article 77) were notified in Novembe
 | **AFM** | 11 Jun 2026 — [PDF](../sources/member-states/AFM-UHT-UAIV_nl-afm-implementation-test_2026-06-11.pdf) | Objects to the way tasks are divided between AFM and DNB |
 | **Openbaar Ministerie** | 2 Jul 2026 — [advice](https://www.om.nl/documenten/2026/07/02/02-07-2026-advies-inzake-uitvoeringswet-ai-verordening) | Objects to AP supervision of the public prosecution service: it fits badly with its place in the legal system |
 | **Raad voor de rechtspraak** | 15 Jul 2026 — [advice](https://www.rechtspraak.nl/binaries/_rts_1784721574163/content/assets/rvdr/wa/2026/rvdr-wa-2026-uitvoeringswet-ai-verordening-jenv.pdf) | Asks to spell out how the tasks of the Procurator General relate to those of the AP |
-| **Afdeling bestuursrechtspraak** | 8 Jul 2026 | Objects to its chair as supervisor. Reported, not confirmed; this is a consultation reply, not the Raad van State's advice on the bill |
+| **Afdeling bestuursrechtspraak** | 8 Jul 2026 — [letter](https://www.raadvanstate.nl/publicaties/consultaties/wetsvoorstel-uitvoeringswet-ai/) | **Supports** its chair as supervisor of its own AI use. Asks to exempt the chair from the articles on the sandbox (4.1) and on cooperation between supervisors (5.1). This is a consultation reply, not the Raad van State's advice on the bill |
 
 <a id="enforcement-gap"></a>
 ## The enforcement gap

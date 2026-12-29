@@ -7,7 +7,7 @@
 - **AI Office:** the **exclusive supervisor** for two groups of AI systems since **27 July 2026**. No decision under these powers is
   registered here.
 - **Commission:** the rules on access to the file and limitation periods are **not adopted**. They were planned for Q4 2026 —
-  [pipeline](../pipeline.md#awaited).
+  [draft text](../../extracts/implementation/IR-ai-office-proceedings-art75c-75d_draft.md) · [pipeline](../pipeline.md#awaited).
 - **Netherlands:** no national supervisor yet for the systems that stay with the Member States — [page](../netherlands.md).
 
 ## Current law
