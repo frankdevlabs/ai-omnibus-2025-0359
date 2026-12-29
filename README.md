@@ -30,7 +30,7 @@ The repo deliberately separates three layers so that links stay stable over time
 | Layer | Folder | What it is | Mutable? |
 |---|---|---|---|
 | **Primary sources** | [`sources/`](sources/) | Register of every official document, with links to authoritative copies | append-only |
-| **Operative-text extracts** | [`extracts/`](extracts/) | Diffable plain-text of the operative articles, for `git diff` across versions — [`adopted/`](extracts/adopted/) is the text in force, [`agreed/`](extracts/agreed/) the provisional agreement, [`commission/`](extracts/commission/) the proposal | versioned |
+| **Operative-text extracts** | [`extracts/`](extracts/) | Diffable plain-text of the operative articles, for `git diff` across versions — [`adopted/`](extracts/adopted/) is the text in force, [`agreed/`](extracts/agreed/) the provisional agreement, [`commission/`](extracts/commission/) the proposal, [`implementation/`](extracts/implementation/) the draft guidelines and implementing acts | versioned |
 | **Analysis** | [`docs/`](docs/) | The human-readable analysis that links *to* the layers above | living |
 
 ### Navigation
@@ -52,6 +52,7 @@ The repo deliberately separates three layers so that links stay stable over time
 - **[`docs/reporting-standard.md`](docs/reporting-standard.md)** — how the status pages are written.
 - **[`sources/README.md`](sources/README.md)** — the document register.
 - **[`extracts/adopted/`](extracts/adopted/)** — the adopted text, per topic, with the differences from the agreed text.
+- **[`extracts/implementation/`](extracts/implementation/)** — drafts of guidelines, implementing acts and templates, per paragraph.
 - **[`extracts/commission/`](extracts/commission/)** — base-text extracts of the Commission proposal (the diff baseline).
 - **[`extracts/agreed/`](extracts/agreed/)** — operative-text extracts of the provisional agreement (PE789.081, 13 May 2026).
 

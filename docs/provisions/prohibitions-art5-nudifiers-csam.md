@@ -34,20 +34,20 @@ Text: [Article 5](../../extracts/adopted/REG-2026-1744_prohibitions-art5.md#poin
 ## Draft guidelines
 
 The [draft addendum](../../sources/commission/AIO-DRAFT-ADDENDUM-ART5_nudification-csam-guidelines_2026-12-02.pdf) of 2 December 2026
-supplements the 2025 guidelines on prohibited practices. It is not the Commission's final view.
+supplements the 2025 guidelines on prohibited practices ([text](../../extracts/implementation/GL-prohibited-practices-nudification-csam-art5_draft.md)). It is not the Commission's final view.
 
 | Subject | What the draft says | Paragraph |
 |---|---|---|
-| Models | The ban covers AI systems, not upstream models | 10 |
-| Private users | Personal, non-professional use falls outside "deployer" | 9, 27 |
-| Reasonably foreseeable | A well-established pathway that works in a significant proportion of cases | 15 |
-| Significant modification | A non-trivial change to code, model or architecture | 16 |
-| Reproducible | The result need not be identical each time | 18 |
-| Consent | A clause in the terms of service is not enough; the GDPR standard applies | 31, 63, 64, 79 |
-| Outside the ban | Swimsuit or underwear edits (59); non-realistic art and medical use (66–69) | 59, 66–69 |
-| Deceased persons | Covered | 54 |
-| Wholly synthetic children | Covered by the CSAM ban | 95–98 |
-| Safeguards | Eight types of measure, (a) to (h) | 75–82 |
+| Models | The ban covers AI systems, not upstream models | [10](../../extracts/implementation/GL-prohibited-practices-nudification-csam-art5_draft.md#para-10) |
+| Private users | Personal, non-professional use falls outside "deployer" | [9](../../extracts/implementation/GL-prohibited-practices-nudification-csam-art5_draft.md#para-9), [27](../../extracts/implementation/GL-prohibited-practices-nudification-csam-art5_draft.md#para-27) |
+| Reasonably foreseeable | A well-established pathway that works in a significant proportion of cases | [15](../../extracts/implementation/GL-prohibited-practices-nudification-csam-art5_draft.md#para-15) |
+| Significant modification | A non-trivial change to code, model or architecture | [16](../../extracts/implementation/GL-prohibited-practices-nudification-csam-art5_draft.md#para-16) |
+| Reproducible | The result need not be identical each time | [18](../../extracts/implementation/GL-prohibited-practices-nudification-csam-art5_draft.md#para-18) |
+| Consent | A clause in the terms of service is not enough; the GDPR standard applies | [31](../../extracts/implementation/GL-prohibited-practices-nudification-csam-art5_draft.md#para-31), [63](../../extracts/implementation/GL-prohibited-practices-nudification-csam-art5_draft.md#para-63), [64](../../extracts/implementation/GL-prohibited-practices-nudification-csam-art5_draft.md#para-64), [79](../../extracts/implementation/GL-prohibited-practices-nudification-csam-art5_draft.md#para-79) |
+| Outside the ban | Swimsuit or underwear edits (59); non-realistic art and medical use (66–69) | [59](../../extracts/implementation/GL-prohibited-practices-nudification-csam-art5_draft.md#para-59), [66](../../extracts/implementation/GL-prohibited-practices-nudification-csam-art5_draft.md#para-66)–[69](../../extracts/implementation/GL-prohibited-practices-nudification-csam-art5_draft.md#para-69) |
+| Deceased persons | Covered | [54](../../extracts/implementation/GL-prohibited-practices-nudification-csam-art5_draft.md#para-54) |
+| Wholly synthetic children | Covered by the CSAM ban | [95](../../extracts/implementation/GL-prohibited-practices-nudification-csam-art5_draft.md#para-95)–[98](../../extracts/implementation/GL-prohibited-practices-nudification-csam-art5_draft.md#para-98) |
+| Safeguards | Eight types of measure, (a) to (h) | [75](../../extracts/implementation/GL-prohibited-practices-nudification-csam-art5_draft.md#para-75)–[82](../../extracts/implementation/GL-prohibited-practices-nudification-csam-art5_draft.md#para-82) |
 
 ## Status
 

@@ -32,6 +32,7 @@ those who negotiated it.
 | [`docs/provisions/`](provisions/) | One page per tracked change |
 | [`docs/what-changed.md`](what-changed.md) | The full comparison; `STATUS.md` holds the headline rows |
 | [`extracts/adopted/`](../extracts/adopted/) | The text in force, per topic; quote from here |
+| [`extracts/implementation/`](../extracts/implementation/) | Drafts, and later final texts, of guidelines, implementing acts and templates |
 | [`docs/fault-lines.md`](fault-lines.md) | What is contested, by whom, why it matters |
 | [`docs/triage/`](triage/) | How a tracker finding was judged |
 
@@ -97,9 +98,9 @@ says when the sources were last checked, **not** that the text was reviewed that
 
 | New information | `STATUS.md` | Also update |
 |---|---|---|
-| The Commission opens a consultation | Commission **Latest act**; a milestone for the closing date | pipeline (open table), provision page, `TIMELINE.md` |
+| The Commission opens a consultation | Commission **Latest act**; a milestone for the closing date | pipeline (open table), provision page, draft text in `extracts/implementation/`, `TIMELINE.md` |
 | A consultation closes | Commission **Stage**; remove the milestone | pipeline (closed table) |
-| The Commission adopts guidelines or an implementing act | Dashboard; Commission **Latest act**; second what-changed table | pipeline, provision page, `what-changed.md`, `sources/README.md`, `TIMELINE.md` |
+| The Commission adopts guidelines or an implementing act | Dashboard; Commission **Latest act**; second what-changed table | final text in `extracts/implementation/`, pipeline, provision page, `what-changed.md`, `sources/README.md`, `TIMELINE.md` |
 | A standard is cited in the Official Journal | Commission **Latest act** | pipeline (standards table), `TIMELINE.md` |
 | The AI Office opens proceedings or takes a decision | AI Office **Stage** and **Latest act** | governance page, `TIMELINE.md` |
 | A corrigendum to the act | Dashboard **Status** | `extracts/adopted/`, provision page, `TIMELINE.md` |

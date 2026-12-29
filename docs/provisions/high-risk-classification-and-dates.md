@@ -6,7 +6,8 @@
 
 - **Dates:** the high-risk rules apply from **2 December 2027** (Annex III) and **2 August 2028** (Annex I). The dates are fixed.
 - **Commission:** the guidelines on classification are **still a draft**, announced as final for the end of 2026 —
-  [pipeline](../pipeline.md#awaited).
+  text: [general](../../extracts/implementation/GL-classification-art6_1-general_draft.md), [Annex I](../../extracts/implementation/GL-classification-art6_2-annex-i_draft.md),
+  [Annex III](../../extracts/implementation/GL-classification-art6_3-annex-iii-0-horizontal_draft.md) · [pipeline](../pipeline.md#awaited).
 - **Standards:** one is cited in the Official Journal, EN 18286:2026 on quality management — [pipeline](../pipeline.md#standards).
 
 ## Current law
