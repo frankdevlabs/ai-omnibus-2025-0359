@@ -7,7 +7,7 @@
 | **Legal basis** | Article 114 TFEU |
 | **Applies / transposes from** | **27 July 2026**; new Article 5 prohibitions **2 December 2026**; high-risk rules **2 December 2027** (Annex III) and **2 August 2028** (Annex I) |
 | **Latest live workstream** | Implementation: **2 consultations open**, **3 texts awaited**, **5 final**, **1 standard cited** — [pipeline](docs/pipeline.md) · [what the act changed](docs/what-changed.md) |
-| **As of** | **29 December 2026** (= `data/tracker-state.yaml` `last_run`) |
+| **As of** | **30 December 2026** (= `data/tracker-state.yaml` `last_run`) |
 
 > Living snapshot — **not legal advice** ([`DISCLAIMER.md`](DISCLAIMER.md)). The act is sourced from the Official Journal, the
 > pipeline from the Commission and CEN-CENELEC JTC 21, the Dutch bill from internetconsultatie.nl and the Tweede Kamer.
