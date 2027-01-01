@@ -7,24 +7,24 @@
 # 2026-12-29: retired legacy IDs no longer in the watchlist tables (T1-02..T1-08,
 # T1-12..T1-14, T2-04) — superseded by the ai_act_watch.py item-list sources below.
 # Item-list sources T1-15..T1-26 had no prior entry -> baselined silently this run.
-last_run: 2026-12-31T14:18:25Z
+last_run: 2027-01-01T14:19:29Z
 sources:
-  # T1-01 OEIL 2025/0359: HTTP 200. Hash drifted (55a21984->8c3ff209); newest key event still 24/07/2026 (final act published, Regulation 2026/1744), no new document/corrigendum/nudifier event after last run. Rotating interest-representative widget. Re-baselined, no issue.
+  # T1-01 OEIL 2025/0359: HTTP 200. Hash drifted (8c3ff209->a9d885c1); newest key event still 24/07/2026 (final act published, Regulation 2026/1744), no new document/corrigendum/nudifier event after last run. Rotating interest-representative widget. Re-baselined, no issue.
   T1-01:
-    last_seen_hash: "sha256:8c3ff209a96871c68e184fe00521bb2c18de5e68c7b82024814dec908dc17c91"
-    last_seen_at: 2026-12-31T14:18:25Z
-  # T1-09 AI-Act timeline: HTTP 200. Hash drifted (9f6ea638->b8694668); page "Last updated: 31 August 2026" unchanged, omnibus dates intact (2 Dec 2027 / 2 Aug 2028). Furniture. Re-baselined, no issue.
+    last_seen_hash: "sha256:a9d885c17b412af1882463928e29942fde8a38492c6ecb8d38f8bbea6ff42788"
+    last_seen_at: 2027-01-01T14:19:29Z
+  # T1-09 AI-Act timeline: HTTP 200. Hash drifted (b8694668->5e36d64a); page "Last updated: 31 August 2026" unchanged, omnibus dates intact (2 Dec 2027 / 2 Aug 2028). Furniture. Re-baselined, no issue.
   T1-09:
-    last_seen_hash: "sha256:b8694668b3b0dedeeacb6d32275e8bda23240944832c592e89b87b3926d1a97a"
-    last_seen_at: 2026-12-31T14:18:25Z
-  # T1-10 NL dossier 21501-33: HTTP 200. Hash drifted (f8df4b25->4f5d1f3f); newest result still 28-12-2026 (pre last-run) with ZERO in-scope keyword (AI-verordening/omnibus/uitkleedapp/kunstmatige) — energy/transport Council agendas. Out of scope. Re-baselined, no issue.
+    last_seen_hash: "sha256:5e36d64a2d7ada671b8fb73a16dc7c7830afeee7a1fc7d53d457d42ce02965ee"
+    last_seen_at: 2027-01-01T14:19:29Z
+  # T1-10 NL dossier 21501-33: HTTP 200. Hash drifted (4f5d1f3f->71bd9c51); newest result still 28-12-2026 (pre last-run) with ZERO in-scope keyword (AI-verordening/omnibus/uitkleedapp/kunstmatige) — energy/transport Council agendas (Energieraad, Transportraad). Out of scope. Re-baselined, no issue.
   T1-10:
-    last_seen_hash: "sha256:4f5d1f3f3890b0d6f06c5c7651f965dc501eae8238c6f526099355f9544f3ef9"
-    last_seen_at: 2026-12-31T14:18:25Z
+    last_seen_hash: "sha256:71bd9c5121413e434bebe1a43e5db46f3cb6e0733a3039f50adea3f8a864013f"
+    last_seen_at: 2027-01-01T14:19:29Z
   # T1-11 NL Kamervragen RSS: HTTP 200 (3 items). Hash UNCHANGED (a73c87d3). No new question/answer. last_seen_at advanced.
   T1-11:
     last_seen_hash: "sha256:a73c87d3955d7e9877533a3b0e690cec8cd35aec9552ce598bb1504b9751f6e0"
-    last_seen_at: 2026-12-31T14:18:25Z
+    last_seen_at: 2027-01-01T14:19:29Z
   # T1-15 Cellar: 69 refs, NEW=0 this run. No new act/corrigendum/proposal. last_seen_at advanced.
   T1-15:
     seen_refs:
@@ -97,15 +97,23 @@ sources:
       - "52025PC0847"
       - "52021PC0206"
       - "52020PC0577"
-    last_seen_at: 2026-12-31T14:18:25Z
-  # T1-16 digital-strategy library: 2 refs, NEW=0. last_seen_at advanced.
+    last_seen_at: 2027-01-01T14:19:29Z
+  # T1-16 digital-strategy library: listing rotated — prior 4 refs dropped off, 8 new refs surfaced. NEW=8: 3 in-scope -> issues #81 (first harmonised standard cited in OJ, Tier-1 threshold; = T1-20 EN 18286:2026:cited-in-OJ), #82 (Art 50 transparency guidelines), #83 (Commission opinion on Transparency CoP, Art 50). 5 out-of-scope (GPAI scientific-panel opinion, AI-model manipulation report, screening-centres meeting, GPAI external-evaluator requirements, Apply-AI/GenAI pilots). seen_refs never shrinks; prior 4 retained.
   T1-16:
     seen_refs:
       - "/en/library/eu-action-plan-cybersecurity-and-artificial-intelligence"
       - "/en/library/factsheet-action-plan-cybersecurity-and-artificial-intelligence"
       - "/en/library/digital-omnibus-ai-regulation-proposal"
       - "/en/library/data-union-strategy-unlocking-data-ai"
-    last_seen_at: 2026-12-31T14:18:25Z
+      - "/en/library/first-harmonised-standard-supporting-ai-act-published-official-journal"
+      - "/en/library/guidelines-transparency-obligations-providers-and-deployers-ai-systems"
+      - "/en/library/commission-opinion-assessment-code-practice-transparency-ai-generated-content"
+      - "/en/library/eu-ai-scientific-panel-publishes-opinion-ai-rd-automation-and-recursive-self-improvement"
+      - "/en/library/report-evaluates-manipulation-risks-ai-models"
+      - "/en/library/second-meeting-european-network-ai-powered-advanced-screening-centres"
+      - "/en/library/requirements-qualified-independent-external-evaluators-general-purpose-ai-models"
+      - "/en/library/outcomes-stakeholder-meeting-genai-pilots-public-administration-apply-ai"
+    last_seen_at: 2027-01-01T14:19:29Z
   # T1-17 digital-strategy news: 6 refs, NEW=0. last_seen_at advanced.
   T1-17:
     seen_refs:
@@ -115,20 +123,20 @@ sources:
       - "/en/news/ai-office-presents-expert-findings-frontier-robotics"
       - "/en/news/commission-launches-challenge-ai-powered-cybersecurity"
       - "/en/news/ai-act-scientific-panel-holds-second-regular-meeting"
-    last_seen_at: 2026-12-31T14:18:25Z
+    last_seen_at: 2027-01-01T14:19:29Z
   # T1-18 digital-strategy consultations: 2 refs, NEW=0. last_seen_at advanced.
   T1-18:
     seen_refs:
       - "/en/consultations/consultation-draft-guidelines-prohibited-practices-ai-systems-generating-non-consensual-intimate"
       - "/en/consultations/european-commission-survey-ai-healthcare-and-pharmaceuticals"
-    last_seen_at: 2026-12-31T14:18:25Z
+    last_seen_at: 2027-01-01T14:19:29Z
   # T1-19 Have-your-say 75c/75d: 3 refs, NEW=0. last_seen_at advanced.
   T1-19:
     seen_refs:
       - "25978:published:DISABLED"
       - "26258:published:CLOSED"
       - "25980:pending:DISABLED"
-    last_seen_at: 2026-12-31T14:18:25Z
+    last_seen_at: 2027-01-01T14:19:29Z
   # T1-20 CEN-CENELEC JTC21: 20 refs, NEW=0. last_seen_at advanced.
   T1-20:
     seen_refs:
@@ -152,13 +160,13 @@ sources:
       - "EN ISO/IEC 5259-3:2025:published"
       - "EN ISO/IEC 5259-4:2025:published"
       - "EN ISO/IEC 8183:2024:published"
-    last_seen_at: 2026-12-31T14:18:25Z
+    last_seen_at: 2027-01-01T14:19:29Z
   # T1-21 EDPB news: 2 refs, NEW=0 (none AI-file). last_seen_at advanced.
   T1-21:
     seen_refs:
       - "https://www.edpb.europa.eu/news/end-of-year-message-from-edpb-chair-anu-talus_en"
       - "https://www.edpb.europa.eu/news/medical-student-fined-eur-20-000-for-unlawful-processing-of-health-data-and-failure-to-respond_en"
-    last_seen_at: 2026-12-31T14:18:25Z
+    last_seen_at: 2027-01-01T14:19:29Z
   # T1-22 European Product Act 2026/0390: 5 refs, NEW=0 (in scope only for Art 147). last_seen_at advanced.
   T1-22:
     seen_refs:
@@ -167,7 +175,7 @@ sources:
       - "SWD(2026)1184"
       - "SWD(2026)1185"
       - "SWD(2026)1186"
-    last_seen_at: 2026-12-31T14:18:25Z
+    last_seen_at: 2027-01-01T14:19:29Z
   # T1-23 Medical devices 2025/0404: 13 refs, NEW=0 (in scope only for Art 4). last_seen_at advanced.
   T1-23:
     seen_refs:
@@ -184,7 +192,7 @@ sources:
       - "SWD(2025)1051"
       - "SWD(2025)1052"
       - "T10-0433/2026"
-    last_seen_at: 2026-12-31T14:18:25Z
+    last_seen_at: 2027-01-01T14:19:29Z
   # T1-24 Tweede Kamer: 15 refs, NEW=0. last_seen_at advanced.
   T1-24:
     seen_refs:
@@ -203,7 +211,7 @@ sources:
       - "2021D39196"
       - "2021D42169"
       - "2026Z28146:open"
-    last_seen_at: 2026-12-31T14:18:25Z
+    last_seen_at: 2027-01-01T14:19:29Z
   # T1-25 Raad van State: 7 refs, NEW=0 (Uitvoeringswet advice still awaited). last_seen_at advanced.
   T1-25:
     seen_refs:
@@ -214,7 +222,7 @@ sources:
       - "w18-23-00113-iv"
       - "w16-21-0369-ii"
       - "w16-21-0105-ii"
-    last_seen_at: 2026-12-31T14:18:25Z
+    last_seen_at: 2027-01-01T14:19:29Z
   # T1-26 Autoriteit Persoonsgegevens: 6 refs, NEW=0. last_seen_at advanced.
   T1-26:
     seen_refs:
@@ -224,20 +232,20 @@ sources:
       - "https://www.autoriteitpersoonsgegevens.nl/actueel/toezichthouders-bieden-begeleiding-bij-innovatieve-ai-ontwikkeling"
       - "https://www.autoriteitpersoonsgegevens.nl/actueel/ap-ai-versnelt-bijna-onbeheersbaar-tweedeling-samenleving-dreigt"
       - "https://www.autoriteitpersoonsgegevens.nl/actueel/sven-stevenson/blog-van-gluurbril-naar-hulpbril"
-    last_seen_at: 2026-12-31T14:18:25Z
-  # T2-01 techpolicy.press RSS: HTTP 200 (healthy, 4285 items). Hash drifted (d38799ab->ad3ededc) from feed rotation; newest item still 27 Dec 2026 (pre last-run), no new item matching AI Omnibus/Digital Omnibus/AI Act/2025/0359/nudif. Re-baselined, no issue.
+    last_seen_at: 2027-01-01T14:19:29Z
+  # T2-01 techpolicy.press RSS: HTTP 200 (healthy, 4285 items). Hash drifted (ad3ededc->7b2d9566) from feed rotation; newest item still 27 Dec 2026 (pre last-run), no new item matching AI Omnibus/Digital Omnibus/AI Act/2025/0359/nudif. Re-baselined, no issue.
   T2-01:
-    last_seen_hash: "sha256:ad3ededc3539a693eece8856578d5059598e526bf542d9f2a0172acc6816e4d8"
-    last_seen_at: 2026-12-31T14:18:25Z
+    last_seen_hash: "sha256:7b2d95669b1040f5776d854b91a5803275f87967ba9dba939e47b9fdddf238a9"
+    last_seen_at: 2027-01-01T14:19:29Z
   # T2-02 medialaws tracker: HTTP 200. Hash UNCHANGED (a190ea5e). No content change. last_seen_at advanced.
   T2-02:
     last_seen_hash: "sha256:a190ea5ed11064c16bf02babd588bbd073cd52611dd0e248e7318f993fc53dcd"
-    last_seen_at: 2026-12-31T14:18:25Z
+    last_seen_at: 2027-01-01T14:19:29Z
   # T2-03 EDRi feed: HTTP 200. Hash UNCHANGED (73ce0468). No new item; no AI Act/Omnibus match. last_seen_at advanced.
   T2-03:
     last_seen_hash: "sha256:73ce04686f2baab2abc431a1aea906c0f0c7d44f9b1ae9559a5e16fbaf1591fd"
-    last_seen_at: 2026-12-31T14:18:25Z
-  # T2-05 globalpolicywatch feed: HTTP 200. Hash UNCHANGED (c37e0b5c). No new item; no EU AI Act/Digital Omnibus/2025/0359. last_seen_at advanced.
+    last_seen_at: 2027-01-01T14:19:29Z
+  # T2-05 globalpolicywatch feed: HTTP 200 (10 items). Hash drifted (c37e0b5c->2305a0d8) from feed rotation; only keyword match is the US "SAFE AI Act" discussion draft (24 Dec 2026) — US bill, not the EU AI Act/2025/0359, out of scope. Re-baselined, no issue.
   T2-05:
-    last_seen_hash: "sha256:c37e0b5c9b86edaa6297b7cbd5f51d688a0da684bd0177ec7987f7b6cea63df1"
-    last_seen_at: 2026-12-31T14:18:25Z
+    last_seen_hash: "sha256:2305a0d8eea749428b143e789d2a141749785d7a6b8f92022d6f642b9169c40b"
+    last_seen_at: 2027-01-01T14:19:29Z
