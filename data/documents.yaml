@@ -621,8 +621,10 @@ documents:
     url: https://digital-strategy.ec.europa.eu/en/policies/code-practice-ai-generated-content
     local: sources/commission/COP-TRANSPARENCY-2026_code-of-practice_2026-06-10.pdf
     notes: >-
-      Final version 10 June 2026; Commission opinion 8 July 2026; AI Board 9 July 2026. Supports
-      compliance with Article 50(2) and (4); simplified routes for SMEs and SMCs.
+      Final version 10 June 2026; Commission opinion 8 July 2026; AI Board 9 July 2026
+      (https://digital-strategy.ec.europa.eu/en/library/commission-opinion-assessment-code-practice-transparency-ai-generated-content):
+      the Commission found the Code adequately covers the obligations in Article 50(2), (4) and (5).
+      Supports compliance with Article 50(2) and (4); simplified routes for SMEs and SMCs.
 
   - id: AIO-DRAFT-ADDENDUM-ART5
     title: "Draft Addendum to the Guidelines on prohibited artificial intelligence practices, in relation to AI systems generating non-consensual intimate material and child sexual abuse material"
